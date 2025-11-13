@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="638acd0a-e611-4667-9f63-0b6629b3b034">
+      <DisplayName>Hoành Sơn Kiếm Pháp</DisplayName>
+      <EffectDesc>Hoành Sơn Kiếm Pháp là đại diện cho võ học theo "phong cách chú trọng kỹ năng (chiêu thức)", với "tốc độ và sự biến hóa chiêu thức" làm sức mạnh cốt lõi. Nó kết hợp sự nhanh nhẹn của kiếm khách giang hồ với sự tao nhã của văn nhân. Ưu điểm của nó nằm ở việc tập kích đơn lẻ và nhanh chóng khuất phục kẻ địch, trong khi nhược điểm bao gồm sự phối hợp không đủ trong các trận chiến nhóm và đòi hỏi cực kỳ cao về phản xạ cũng như kinh nghiệm chiến đấu của người dùng. Phong cách "tao nhã nhanh nhẹn với khả năng gây tử vong chỉ bằng một đòn" này hoàn toàn phù hợp với triết lý "ẩn mình trong thị trấn, tùy ý giải quyết ân oán" của phái Hoành Sơn.
+ Hiệu quả: Tăng cường uy lực pháp bảo và tính linh hoạt của pháp bảo. Học được kỹ năng chiến đấu: Hồi Phong Lạc Nhạn Kiếm.
+</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan2</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>31359187-8e51-47c2-85a9-7ce117196d50</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Skills>
+			<li>Hồi Phong Lạc Nhạn Kiếm</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

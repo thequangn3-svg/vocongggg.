@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="8043aa46-ea37-43da-b659-1af254a6cbd1">
+      <DisplayName>Giáng Long Thập Bát Chưởng</DisplayName>
+      <EffectDesc>Vào những năm Bắc Tống, Giáng Long Thập Bát Chưởng vốn là “Giáng Long Nhị Thập Bát Chưởng”, do bang chủ Cái Bang Uông Kiếm Thông truyền lại cho Tiêu Phong. Tiêu Phong và Hư Trúc đã tinh giản nó thành mười tám chưởng, do Hư Trúc truyền lại hộ. Cuối thời Nam Tống, Hồng Thất Công truyền lại toàn bộ chưởng pháp cho Quách Tĩnh, Quách Tĩnh lại truyền cho con rể Gia Luật Tề. Sau khi thành Tương Dương thất thủ, Quách Tĩnh đã giấu bí kíp võ công “Giáng Long Thập Bát Chưởng” bên trong Ỷ Thiên Kiếm. Đến cuối thời Nguyên, bang chủ Sử Hỏa Long chỉ học được mười hai chưởng. Sau khi Sử Hỏa Long bị giết, Giáng Long Thập Bát Chưởng biến mất khỏi thế gian. Sau này, Trương Vô Kỵ nhận được bí kíp do Quách Tĩnh giấu trong Ỷ Thiên Kiếm, và đã học được toàn bộ chưởng pháp Giáng Long Thập Bát Chưởng. Học được kỹ năng: Kháng Long Hữu Hối. Học được cách luyện chế Bí bảo - Ỷ Thiên Kiếm, Đồ Long Đao.</EffectDesc>
+      <Difficulty>20</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Skill</Type>
+      <Modifier>b13a1dbd-76bd-4daf-ad4e-ebc2eba1c343</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Kháng Long Hữu Hối</li>
+		</Skills>
+		<Fabaos>
+			<li>Ỷ Thiên Kiếm</li>
+			<li>Đồ Long Đao</li>
+		</Fabaos>
+    </Esoterica>
+  </List>
+</Esotericas>

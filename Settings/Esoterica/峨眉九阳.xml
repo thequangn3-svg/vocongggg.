@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="f37b6c7d-f44c-4049-aca0-2e2e0a8fbf44">
+      <DisplayName>Nga Mi Cửu Dương Công</DisplayName>
+      <EffectDesc>Quách Tương đã dung hợp nó với các đoạn rời rạc của Cửu Âm Chân Kinh truyền lại trong gia đình, từ đó thiết lập nên hệ thống võ học độc đáo của phái Nga Mi. Đặc trưng bởi sự rộng lớn và tinh tế, nó kết hợp nội lực thuần dương của Cửu Dương Thần Công với sự âm nhu và khéo léo của Cửu Âm Chân Kinh. Các kỹ thuật có lẽ kết hợp các yếu tố võ học của gia đình họ Quách, cùng với các khái niệm từ Đạo giáo và Phật giáo, nhấn mạnh sự phối hợp khéo léo giữa nội lực và chiêu thức. Nó giải phóng sức mạnh nội lực Cửu Dương thông qua các kỹ thuật tinh tế và đa dạng, sở hữu phong cách pha trộn giữa cương và nhu, cùng với các chiêu thức linh hoạt và đa năng. Hiệu quả: Tăng tính linh hoạt của pháp bảo, tăng số lượng pháp bảo và Linh Hồn của thuật pháp (Thuật Pháp Nguyên Linh) lên 1 mỗi loại, đồng thời cải thiện Vận Khí và Ngộ Tính lần lượt 10%.</EffectDesc>
+      <Difficulty>6</Difficulty>
+      <StarLevel>1</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan1</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>731c38a6-8174-42f6-a2a6-774bb2c49251</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

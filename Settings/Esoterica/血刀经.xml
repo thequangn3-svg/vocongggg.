@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="a81e1eaa-3bf7-4c34-8166-9901276f6c4d">
+      <DisplayName>Huyết Đao Kinh</DisplayName>
+      <EffectDesc>Là tuyệt học trấn phái của phái Huyết Đao ở Tây Tạng, được chia làm hai phần: nội công và đao pháp. Huyết Đao Đao Pháp cực kỳ quái dị, mỗi chiêu đều chém bổ từ những phương vị không thể ngờ tới, nội công cực kỳ quỷ dị nhưng uy lực lại rất lớn. Huyết Đao Lão Tổ nhờ công pháp này mà hoành hành giang hồ Trung Nguyên, hiếm có đối thủ. Địch Vân sau khi học được, võ công cũng được nâng cao rất nhiều. Hiệu quả: Tăng tốc độ xoay chuyển của pháp bảo, khoảng cách đẩy lùi, uy lực pháp bảo. Tăng giới hạn cấp độ chiến đấu. Nhận được phương pháp luyện chế Bí bảo "Huyết Đao".</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>82efa0a7-adab-41db-8674-41b9b1eea73a</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Fabaos>
+			<li>Huyết Đao</li>
+		</Fabaos>
+    </Esoterica>
+  </List>
+</Esotericas>

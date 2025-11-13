@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="a3ef2c76-c0de-4069-bb78-f2ff23376c1f">
+      <DisplayName>Không Minh Quyền</DisplayName>
+      <EffectDesc>Không Minh Quyền là bảy mươi hai chiêu quyền pháp do "Lão Ngoan Đồng" Chu Bá Thông của "Toàn Chân Giáo" sáng tạo ra trong tiểu thuyết võ hiệp Kim Dung, là quyền thuật chí nhu (mềm mại nhất) trong thiên hạ. Chu Bá Thông bị Đông Tà Hoàng Dược Sư giam cầm trên đảo Đào Hoa mười lăm năm, trong thời gian đó ông khổ luyện võ học, vì không có người đối luyện nên đành dùng tay trái và tay phải đánh nhau, từ đó lĩnh ngộ được yếu chỉ "lấy hư đánh thực, lấy không đủ thắng có thừa", cuối cùng sáng tạo ra Không Minh Quyền.
+Hiệu quả: Giảm mạnh Đạo Hạnh của bản thân, tăng giá trị cơ bản của Tâm Cảnh, tăng khả năng lá chắn (Hộ Thuẫn Năng Lực), tăng đáng kể uy lực thuật pháp. Học được kỹ năng chiến đấu -- Không Ốc Trụ Nhân (lá chắn), Không Không Như Dã (thuật pháp chiến đấu).</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>b82b0127-e9f8-44b5-bd00-df017d1c7034</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+      </ProduceMode>
+	  <Skills>
+			<li>Không Ốc Trụ Nhân</li>
+			<li>Không Không Như Dã</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

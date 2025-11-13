@@ -1,0 +1,20 @@
+<FightSkills><List>
+<Skill Name="七伤拳">
+		<DisplayName>七伤拳</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Tu</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>1200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>3500</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Aoe</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>400001</HitEffect>
+		<BombEffect>10000</BombEffect>
+	</Skill>
+	</List></FightSkills>

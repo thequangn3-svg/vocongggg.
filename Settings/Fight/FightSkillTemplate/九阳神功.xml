@@ -1,0 +1,22 @@
+<FightSkills><List>
+	
+	<Skill Name="烈阳护体"><!--护体真强基础模板 --> 
+		<DisplayName>烈阳护体</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Sheild</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>30</CD>
+		<LingCost>400</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng10</CastAni>
+		<Value>2</Value>
+		<Value2>25</Value2>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>90004</HitEffect>
+	</Skill>
+	
+</List></FightSkills>

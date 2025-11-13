@@ -1,0 +1,21 @@
+<FightSkills><List>
+	
+	<Skill Name="太玄吐纳术"><!--恢复技能基础模板 --> 
+		<DisplayName>太玄吐纳术</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>25</CD>
+		<LingCost>100</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>8300</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>90006</HitEffect>
+	</Skill>
+	
+</List></FightSkills>

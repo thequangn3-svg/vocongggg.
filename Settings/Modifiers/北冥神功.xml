@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="0e40a443-af29-4f45-8164-c6ca905f02d7">
+      <DisplayName>北冥神功</DisplayName>
+      <Desc>增加500壽元，增加護御能力和飲氣效率，增加靈氣值。</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Properties>
+        <li Name="MaxAge" AddP="0" AddV="500" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcFight_ShieldConversionRate" AddP="0" AddV="0" BAddP="0.25" BAddV="0" Type="4" />
+        <li Name="NpcFight_ShieldConversionRateAddP" AddP="0" AddV="0" BAddP="0.25" BAddV="0" Type="4" />
+        <li Name="NutritionWaterAutoRecover" AddP="0" AddV="0" BAddP="0" BAddV="0.5" Type="3" />
+        <li Name="NpcLingMaxValue" AddP="0" AddV="5000000" BAddP="0" BAddV="0" Type="1" />
+		<li Name="LingAbsorbSpeed" AddP="10"/>
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+  <Modifier Name="北冥神功" Type="Normal">
+		<DisplayName>北冥神功</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="10000"/>
+			<li Name="LingAbsorbSpeed" BAddV="10"/>
+		</Properties>
+	</Modifier> 
+</ModifierDefs>

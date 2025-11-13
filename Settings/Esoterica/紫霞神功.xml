@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="f78cb19f-b6a7-4525-a8dd-c3457c27cc8d">
+      <DisplayName>Tử Hà Thần Công</DisplayName>
+      <EffectDesc>Tử Hà Thần Công là nội công trấn phái của Khí Tông phái Hoa Sơn trong 《Tiếu Ngạo Giang Hồ》, được mệnh danh là "Hoa Sơn Cửu Công, đệ nhất Tử Hà", chỉ dòng chưởng môn mới được phép tu luyện. Đặc điểm của nó là khi tu luyện cần tâm không tạp niệm, tuần tự tiến lên, tiến độ khá chậm và kỵ việc dừng lại giữa chừng, nếu không dễ bị tẩu hỏa nhập ma. Khi vận công, khuôn mặt sẽ phát ra ánh tím, có thể tăng cường nội lực và uy lực chiêu thức.
+Hiệu quả: Tăng Linh Khí, Cảm Khí (Khí Cảm), giá trị cơ bản của Tâm Cảnh, nhưng tiêu hao cũng rất lớn, chú trọng tốc chiến tốc thắng.</EffectDesc>
+      <Difficulty>8</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan1</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>93789aee-79b4-41be-9fb4-6f2dbdbd42ad</Modifier>
+      <ProduceMode>
+        <InitialUnlock>1</InitialUnlock>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>0.5</DropRate>
+        <DanFormula>
+        </DanFormula>
+      </ProduceMode>
+	  <Skills>
+			<li>Tử Hà Thần Công</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

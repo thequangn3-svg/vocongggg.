@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="d1fbeeaa-5d7e-43a4-9feb-e51a4e10d9c4">
+      <DisplayName>Võ Đang Cửu Dương Công</DisplayName>
+      <EffectDesc>Khi còn trẻ, Tổ sư khai phái Võ Đang là Trương Tam Phong đã lĩnh ngộ được một phần nội dung từ 《Cửu Dương Chân Kinh》 do Giác Viễn Đại Sư của Thiếu Lâm tụng lại, sau đó kết hợp với việc nghiên cứu Đạo Tàng, sáng tạo ra võ công của phái Võ Đang, trong đó có Võ Đang Cửu Dương Công. Đây là nền tảng nội công của phái Võ Đang, chú trọng lấy nhu khắc cương, mượn lực đánh lực, đặc điểm là hình thần hợp nhất, dùng ý mà không dùng lực, tròn xoay quán xuyến (thông suốt).
+Hiệu quả: Tăng khả năng hộ thể (phòng ngự), tăng tuổi thọ +100, tăng nhẹ giá trị Linh Khí cơ bản, Căn Cốt tăng một phần mười (10%).</EffectDesc>
+      <Difficulty>5</Difficulty>
+      <StarLevel>1</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan1</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>20553406-40e0-4e95-b807-32455aea7548</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

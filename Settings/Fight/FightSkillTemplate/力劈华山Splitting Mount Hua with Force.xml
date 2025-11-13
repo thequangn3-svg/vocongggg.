@@ -1,0 +1,21 @@
+<FightSkills><List>
+	<Skill Name="Splitting Mount Hua with Force">
+		<DisplayName>Splitting Mount Hua with Force</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Tu</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>8</CD>
+		<LingCost>100</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>1050</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Aoe</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>56</HitEffect>
+		<BombEffect>400008</BombEffect>
+	</Skill>
+	</List></FightSkills>

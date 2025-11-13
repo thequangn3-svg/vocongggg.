@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="522c4ff8-2262-4e70-adbb-187c18c3768a">
+      <DisplayName>Hành Sơn Kiếm Pháp</DisplayName>
+      <EffectDesc>Hành Sơn Kiếm Pháp là hình mẫu của võ học theo "phong cách phòng ngự", với triết lý cốt lõi là "Lá Chắn Từ Bi". Các chiêu thức của nó thể hiện nguyên lý Phật giáo "cứu giúp chứ không hủy diệt người khác" xuyên suốt. Sức mạnh của nó nằm ở sự bền bỉ và khả năng làm việc nhóm, trong khi điểm yếu là khả năng tấn công chủ động tương đối yếu—khiến nó phù hợp để bảo vệ hơn là áp đảo. Điều này hoàn toàn phù hợp với thái độ "ẩn cư mà không bị thế tục làm vấy bẩn" của phái Hành Sơn.
+ Hiệu quả: Tăng cường uy lực pháp bảo và khả năng hộ thân (phòng ngự cơ thể).</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan2</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>135524cf-f033-4655-be77-438c3c87c0c8</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

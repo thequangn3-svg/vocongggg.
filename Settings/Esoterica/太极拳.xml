@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="aef9e899-19d6-4684-a867-5420514f4edb">
+      <DisplayName>Thái Cực Quyền</DisplayName>
+      <EffectDesc>Thái Cực Quyền hoàn toàn phá vỡ logic "lấy lực đối lực" của võ học truyền thống, nhấn mạnh "dẫn vào chỗ không, bốn lạng bạt ngàn cân". Nó không theo đuổi sự cương mãnh của chiêu thức, mà thông qua thả lỏng cơ thể, thân pháp uyển chuyển, dẫn dắt sức mạnh của đối thủ chệch hướng, rồi thuận thế phản kích. Ví dụ: Đối thủ ra quyền cương mãnh, cao thủ Thái Cực Quyền sẽ dùng nhu kình tiếp nhận trước, như "dòng nước gặp đá" tránh đi mũi nhọn, sau đó mượn lực phản hồi của đối phương để quật ngã, thể hiện tư tưởng Đạo gia "nhu có thể khắc cương". Hiệu quả: Tăng đáng kể uy lực thuật pháp, tăng khả năng lá chắn (Hộ Thuẫn Năng Lực), giá trị cơ bản của Tâm Cảnh. Học được chiến đấu pháp thuật -- Dã Mã Phân Tông, lá chắn phòng ngự -- Thủ Huy Tỳ Bà.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Skill</Type>
+      <Modifier>5fcb083a-ab40-433e-8bef-bbbd59ee2a1b</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Dã Mã Phân Tông</li>
+			<li>Thủ Huy Tỳ Bà</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+  <List>
+    <ThingDef Type="Item" Name="屠龙刀" Parent="MiBaoBase">
+      <ThingName>Đồ Long Đao</ThingName>
+      <TexPath>res\Sprs\object_zhengfatianxia\object_PTdao01</TexPath>
+      <FabaoTexPath>res\Sprs\object_zhengfatianxia\object_MBdao01</FabaoTexPath>
+      <Desc>Đồ Long Đao được Quách Tĩnh và Hoàng Dung mời thợ thủ công lành nghề, pha trộn Huyền Thiết Trọng Kiếm do Thần Điêu Đại Hiệp Dương Quá tặng cùng tinh kim phương Tây mà đúc thành. Huyền Thiết Trọng Kiếm là kiếm của "Kiếm Ma" Độc Cô Cầu Bại, sau này thuộc về Dương Quá. Huyền thiết có màu đen sẫm, mật độ lớn, điểm nóng chảy cao, độ cứng cao và có từ tính, là vật liệu quý hiếm để chế tạo thần binh lợi khí. Việc thêm tinh kim phương Tây vào giúp Đồ Long Đao có phẩm chất ưu việt hơn. Nó cực kỳ sắc bén, cắt sắt như bùn, có thể dễ dàng chặt đứt các vật phẩm làm từ thép; như Du Đại Nham từng dùng nó để dễ dàng chặt đứt cửa khoang và mỏ neo đúc bằng thép. Nó cứng và khó bị hư hại, không thể bị nấu chảy bằng lửa thông thường, "Trường Bạch Tam Cầm" dùng ống thổi lớn thổi lửa, ngọn lửa trong lò từ đỏ chuyển sang xanh, từ xanh chuyển sang trắng, nhưng Đồ Long Đao vẫn không hề hấn gì. Nó cực kỳ nặng, chỉ dài khoảng ba thước nhưng nặng tới hơn một trăm cân, người thường khó có thể vung nhẹ được, đặc tính nặng nề giúp tăng cường lực tấn công trong chiến đấu, khiến đối thủ khó chống đỡ.</Desc>
+      <ElementKind>None</ElementKind>
+      <Item Kind="Equipment">
+        <PhysicalLables>
+          <li>Sharp</li>
+          <li>HighDensity2</li>
+          <li>GreatThing_Knock</li>
+          <li>Heavy1</li>
+        </PhysicalLables>
+        <BeMade>
+          <CostItems>
+            <Item name = "Item_BossLong_Jiao" count = "1"/>
+            <Item name = "Item_JinEssence" count = "3"/>
+            <Item name = "Item_DarksteelBlock" count = "100"/>
+          </CostItems>
+        </BeMade>
+        <Fabao>
+          <ActiveCondition>
+            <Condition eventid = "KillCount" des = "Mang theo phôi bảo vật tiêu diệt 15 sinh linh giới tính nữ, khi đó thần đao sẽ tự thành." needcount = "15" sex = "2"/>
+          </ActiveCondition>
+          <SpecialAbility>
+            <Ability Kind="FristHitPowerUp" fParam1="10" Desc="Uy lực nhát chém đầu tiên tăng 10 lần, Pháp bảo bổ sung Linh Khí sẽ thiết lập lại."/>
+            <Ability Kind="FlyDamageAddP" fParam1="0.01" Desc="Mỗi 1 giây bay, uy lực cơ bản của bảo đao tăng 1%, sẽ bị xóa khi quay về."/>
+          </SpecialAbility>
+        </Fabao>
+      </Item>
+      <Element>
+        <Kind>None</Kind>
+      </Element>
+    </ThingDef>
+    <ThingDef Type="Item" Name="倚天剑" Parent="MiBaoBase">
+      <ThingName>Ỷ Thiên Kiếm</ThingName>
+      <TexPath>res\Sprs\object_zhengfatianxia\object_PTjian01</TexPath>
+      <FabaoTexPath>res\Sprs\object_zhengfatianxia\object_MBjian01</FabaoTexPath>
+      <Desc>Ỷ Thiên Kiếm được đúc từ Huyền Thiết Trọng Kiếm pha trộn tinh kim phương Tây. Là một trong những thần binh sắc bén nhất đương thời, có thể dễ dàng chặt đứt các loại binh khí và vật phẩm, có ưu thế cực lớn trong chiến đấu. (Kích hoạt sau khi trang bị và vượt qua 7 lần Thiên Kiếp Phi Thăng)</Desc>
+      <ElementKind>None</ElementKind>
+      <Item Kind="Equipment">
+        <PhysicalLables>
+          <li>Light2</li>
+          <li>Sharp</li>
+          <li>Hard2</li>
+          <li>GreatThing_Knock</li>
+        </PhysicalLables>
+        <BeMade>
+          <CostItems>
+            <Item name = "Item_BossLong_Jiao" count = "1"/>
+            <Item name = "Item_JinEssence" count = "3"/>
+            <Item name = "Item_DarksteelBlock" count = "100"/>
+          </CostItems>
+        </BeMade>
+        <Fabao>
+          <ActiveCondition>
+            <Condition eventid = "BrokenNeck" des = "Mang theo bảo vật vượt qua 7 lần Thiên Kiếp Phi Thăng" needcount = "7" lParam = "God2" />
+          </ActiveCondition>
+          <SpecialAbility>
+            <Ability Kind="HitSameFabaoAndEffect" nParam1="8" nParam2="1" Desc="Mỗi khi tấn công cùng một pháp bảo 8 lần, có thể làm cho nó mất hiệu lực, thời gian duy trì liên quan đến phẩm cấp của nó."/>
+            <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="Khi đối đầu với pháp bảo, gây thêm 1.5 lần sát thương."/>
+          </SpecialAbility>
+        </Fabao>
+      </Item>
+    </ThingDef>
+    <ThingDef Type="Item" Name="血刀" Parent="MiBaoBase">
+      <ThingName>Huyết Đao</ThingName>
+      <TexPath>res\Sprs\object_zhengfatianxia\object_PTdao01</TexPath>
+      <FabaoTexPath>res\Sprs\object_zhengfatianxia\object_MBdao01</FabaoTexPath>
+      <Desc>Khi chiến đấu bằng Huyết Đao, uy lực của "Huyết Đao" sẽ tăng mạnh theo sự gia tăng của sát khí, và có thể hút máu kẻ địch để tăng khả năng duy trì và chiến đấu của bản thân. (Kích hoạt sau khi trang bị và tiêu diệt 15 sinh linh giới tính nữ)</Desc>
+      <ElementKind>None</ElementKind>
+      <Item Kind="Equipment">
+        <PhysicalLables>
+          <li>Sharp</li>
+          <li>HighDensity2</li>
+          <li>GreatThing_Knock</li>
+          <li>Heavy1</li>
+        </PhysicalLables>
+        <BeMade>
+          <CostItems>
+            <Item name = "Item_CopperRock" count = "100"/>
+            <Item name = "Item_HuoEssence" count = "3"/>
+            <Item name = "Item_DarksteelBlock" count = "100"/>
+          </CostItems>
+        </BeMade>
+        <Fabao>
+          <ActiveCondition>
+            <Condition eventid = "KillCount" des = "Mang theo phôi bảo vật tiêu diệt 15 sinh linh giới tính nữ, khi đó thần đao sẽ tự thành." needcount = "15" sex = "2"/>
+          </ActiveCondition>
+          <SpecialAbility>
+            <Ability Kind="HitAddRecovery" fParam1="0.3"  Desc="30% sát thương gây ra sẽ được bổ sung thành Linh Khí cho bản thân pháp bảo."/>
+            <Ability Kind="LastLingCostPowerUp" nParam1="10000" fParam1="0.15" fParam2="10"  Desc="Mỗi khi tiêu hao 10000 điểm Linh Khí, sát thương tăng 15%, tối đa tăng 1000%. Sẽ thiết lập lại khi pháp bảo được bổ sung Linh Khí."/>
+          </SpecialAbility>
+        </Fabao>
+      </Item>
+      <Element>
+        <Kind>None</Kind>
+      </Element>
+    </ThingDef>
+    <ThingDef Type="Item" Name="玉峰针" Parent="MiBaoBase">
+      <ThingName>Ngọc Phong Châm</ThingName>
+      <TexPath>res\Sprs\object_zhengfatianxia\object_PTdingzi01</TexPath>
+      <FabaoTexPath>res\Sprs\object_zhengfatianxia\object_MBdingzi01</FabaoTexPath>
+      <Desc>Ám khí tiêu biểu nhất của Cổ Mộ Phái. Kim châm mảnh như lông trâu, người thường một khi bị đâm trúng, nếu không kịp thời cứu chữa, trong chốc lát sẽ đau đớn không chịu nổi, toàn thân tê liệt. Nó được rèn từ Huyền Thiết, Hàn Tinh, Linh Thạch của Tiên giới, sau đó được tôi luyện thành kim châm theo nguyên lý Kim Thủy Tương Sinh, có chất liệu cứng và sắc bén. Khi ngự dụng bảo vật này để đối địch, nó nhỏ như râu muỗi, một khi kích hoạt sẽ phân tách thành 9 phân thân tấn công kẻ địch, vô cùng huyền diệu. (Kích hoạt sau khi trang bị và tiêu hao 10.000.000 Linh Khí)</Desc>
+      <ElementKind>None</ElementKind>
+      <Item Kind="Equipment">
+        <PhysicalLables>
+          <li>GreatThing_Attack_TianLang</li>
+          <li>GreatThing_Fly</li>
+          <li>Sharp</li>
+        </PhysicalLables>
+        <BeMade>
+          <CostItems>
+            <Item name = "Item_SilverBlock" count = "100"/>
+            <Item name = "Item_DarksteelBlock" count = "10"/>
+            <Item name = "Item_LingStone" count = "100"/>
+          </CostItems>
+        </BeMade>
+        <Fabao>
+          <ActiveCondition>
+            <Condition eventid = "UseNpcLing" des = "Mang theo phôi tổng cộng tiêu hao 10000000 điểm Linh Khí" needcount = "10000000" />
+          </ActiveCondition>
+          <SpecialAbility>
+            <Ability Kind="HitCountAddMirror" nParam1="9" nParam2="9" fParam1="9" Desc="Mỗi khi tấn công 9 lần, sẽ tạo ra 9 phân thân râu muỗi, duy trì 9 giây."/>
+          </SpecialAbility>
+        </Fabao>
+      </Item>
+      <Element>
+        <Kind>None</Kind>
+      </Element>
+    </ThingDef>
+  </List>
+</ThingDefs>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="d2958582-3b09-4fb0-a5c7-136e9129b64b">
+      <DisplayName>Tịch Tà Kiếm Phổ</DisplayName>
+      <EffectDesc>Tu luyện Tịch Tà Kiếm Phổ cần phải tự cung trước. Điều này là do phương thức tu luyện nội công của kiếm pháp này rất đặc biệt, nếu không làm như vậy, các vấn đề như nóng nảy sinh trong quá trình tu luyện sẽ khiến người luyện tẩu hỏa nhập ma. Người tu luyện cần phải dung hợp cao độ thân pháp và kiếm pháp, đạt được hiệu quả thân hình linh hoạt, kiếm chiêu quỷ dị nhanh nhẹn. Thông qua các chiêu thức và phương thức phát lực đặc biệt, phát huy tối đa uy lực của kiếm pháp. Hiệu quả: Tăng giới hạn cấp độ Ngự Khí (điều khiển pháp bảo), tăng cực lớn uy lực, số lượng pháp bảo, tốc độ di chuyển, tốc độ chạy trên bản đồ, giá trị Linh Khí tối đa. Dương Căn - Đã Mất.</EffectDesc>
+      <Difficulty>20</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>67635d4d-2c95-482e-acff-1ea63411f792</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <MyTreasure>1</MyTreasure>
+    </Esoterica>
+  </List>
+</Esotericas>

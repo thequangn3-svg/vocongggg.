@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="67635d4d-2c95-482e-acff-1ea63411f792">
+      <DisplayName>辟邪剑法</DisplayName>
+      <Desc>增加御器等级上限，法宝威力，数量，移动速度，灵气最大值。阳根-已失去。</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Fabao" Level="0" LevelOver="5" Type="2" />
+      </Skills>
+	  <BanBodyParts>
+			<li>Genitals</li>
+		</BanBodyParts>
+      <Properties>
+        <li Name="NpcFight_FabaoPowerAddP" AddP="30" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoMaxLingAddP" AddP="30" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoNum" AddP="0" AddV="2" BAddP="0" BAddV="0" Type="1" />
+        <li Name="MoveSpeed" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcLingMaxValue" AddP="0" AddV="0" BAddP="0" BAddV="200" Type="3" />
+		<li Name="WorldMapFlySpeedAddP" AddP="10" AddV="0" BAddP="0" BAddV="0" Type="2" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

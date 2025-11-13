@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="617b1b50-4606-4c04-8fce-6dd251e6aa51">
+      <DisplayName>Thái Huyền Kinh</DisplayName>
+      <EffectDesc>Nội công tâm pháp của "Thái Huyền Kinh" được ẩn chứa trong các đồ phổ và văn tự hình nòng nọc trên vách đá đảo Hiệp Khách. Người tu luyện cần phải dẫn dắt nội lực vận hành theo phương thức đặc biệt, nối liền hàng trăm huyệt đạo trên toàn thân thành một luồng nội tức. Nguyên lý của nó là thông qua hô hấp thổ nạp, hấp thu linh khí trời đất chuyển hóa thành nội lực, khiến nội lực tự sinh tự trưởng, sinh sôi không ngừng. Người tu luyện có thể dung hợp nội công với kiếm pháp, chưởng pháp, khinh công, v.v., đạt đến hiệu quả tùy tâm sở dục, gặp mạnh càng mạnh. Tuy nhiên, công pháp này dễ bị chú giải bằng chữ viết làm nhiễu loạn, người không biết chữ trái lại có thể dễ dàng lĩnh ngộ hơn. Hiệu quả: Tăng uy lực thuật pháp cơ bản, tiêu hao linh khí, uy lực pháp bảo, 15% hồi linh pháp bảo, tăng Ngũ Duy (năm chỉ số cơ bản) lên một phần mười (10%), tăng tốc độ hồi linh khí.</EffectDesc>
+      <Difficulty>20</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>397230a5-6019-4a83-b919-811e4ca43fd5</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Skills>
+			<li>Thái Huyền Thổ Nạp Thuật</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

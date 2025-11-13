@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="6d1c25e6-a445-4e9f-b7fb-7d52b62247bd">
+      <DisplayName>Liên Thành Quyết</DisplayName>
+      <EffectDesc>Cũng gọi là Đường Thi Kiếm Pháp, chiêu thức đặt tên hoàn toàn dựa vào Đường thi, mỗi chiêu là một câu thơ, như "Thức Đâm Vai", "Thức Tát Tai", "Thức Bỏ Kiếm", v.v. Kiếm pháp tinh diệu và uy lực cực lớn. Thích Trường Phát, để che mắt thiên hạ, cố ý xuyên tạc 《Đường Thi Kiếm Pháp》 thành "Nằm Thây Kiếm Pháp" (躺尸剑法), và đổi tên các chiêu thức thành các chữ đồng âm hoặc chữ khác hình cùng âm. Hiệu quả: Tăng tất cả các lợi ích liên quan đến chỉ số cơ bản của pháp bảo, tăng giới hạn cấp độ chiến đấu, tăng hai phần mười (20%) Căn Cốt.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>39dc937b-dcb6-4639-813e-55d511edd72f</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Skills>
+			<li>Liên Thành Kiếm Pháp</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

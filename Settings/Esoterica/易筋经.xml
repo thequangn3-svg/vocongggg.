@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="89de5623-e43b-4ce2-a4dd-59b45f794fcf">
+      <DisplayName>Dịch Cân Kinh</DisplayName>
+      <EffectDesc>《Dịch Cân Kinh》dung hợp tư tưởng Thiền Tông, nhấn mạnh việc chỉ thẳng vào tâm người, thấy tính thành Phật. Nó không chỉ là sự truyền thừa kỹ nghệ võ học, mà còn là phương pháp tu hành tâm linh, thể hiện mối liên hệ nội tại giữa võ học và Thiền Tông, tức là võ học không chỉ là sự thể hiện kỹ nghệ bên ngoài, mà còn là sự thể hiện tu dưỡng tinh thần bên trong. Ví dụ, Tăng quét rác (Tảo Địa Tăng) do lĩnh ngộ sâu sắc 《Dịch Cân Kinh》, đạt đến cảnh giới "Vô Ngã", võ công thâm bất khả trắc (khó lường) và mang lòng từ bi. Hiệu quả: Tăng khả năng hộ vệ (phòng ngự), tính ổn định của Tâm Cảnh, tăng mạnh giá trị tối đa của Linh Khí cơ bản. Tăng khả năng hồi phục vết thương. Học được bí thuật - Dịch Cân Tẩy Tủy, có thể tiêu hao Nguyên Khí để tái tạo các bộ phận Căn Cốt.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>a42f3a36-c3a3-4b9d-a202-9ff3fca8d97a</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Magics>
+			<li>Dịch Cân Tẩy Tủy</li>
+	</Magics>
+    </Esoterica>
+  </List>
+</Esotericas>

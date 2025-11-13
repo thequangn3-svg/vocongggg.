@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="c0528a09-cbf9-43be-89ee-d50304f6c700">
+      <DisplayName>Nhất Khí Hóa Tam Thanh</DisplayName>
+      <EffectDesc>Tinh túy của "Nhất Khí Hóa Tam Thanh" nằm ở chỗ "phân hóa", khi thi triển, một kiếm đâm ra, cổ tay rung nhẹ, chiêu kiếm tức khắc phân thành ba, dường như đồng thời đâm vào ba đường Thượng, Trung, Hạ của đối thủ, nhưng thực chất là một thật hai giả, mũi kiếm thật ẩn trong hư ảnh, khiến đối thủ khó lòng phân biệt chiêu kiếm nào là thực, từ đó rơi vào thế bị động. Hiệu quả: Tăng thêm hai ô pháp bảo, tăng mạnh uy lực pháp bảo, khả năng đẩy lùi và tốc độ xoay chuyển. Học được chiến đấu pháp thuật -- Nhất Khí Hóa Tam Thanh.</EffectDesc>
+      <Difficulty>12</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>cafda00a-d3dd-4b83-93e5-35609bb59b81</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+      </ProduceMode>
+	   <Skills>
+			<li>Nhất Khí Hóa Tam Thanh</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

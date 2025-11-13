@@ -1,0 +1,23 @@
+<FightSkills><List>
+
+<Skill Name="九阴神爪"><!--伤害技能基础模板 --> 
+		<DisplayName>九阴神爪</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>20</CD>
+		<LingCost>1000</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>3000</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Aoe</Shape>
+		<SelectType>Target</SelectType>
+		<HitEffect>400003</HitEffect>
+		<BombEffect>400003</BombEffect>
+	</Skill>
+	
+</List></FightSkills>

@@ -1,0 +1,1468 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+  <List>
+    <ThingDef Type="Building" Name="Kitchen" Parent="ProductionBase">
+      <ThingName>Bếp Lò</ThingName>
+      <Desc>Bàn làm việc dùng để nấu nướng thức ăn.</Desc>
+      <TexPath>res/Sprs/buildingnew/building_cooktop1a</TexPath>
+      <SelectAble>1</SelectAble>
+      <TexScale>1.1</TexScale>
+      <CastShadow>1</CastShadow>
+      <Beauty>1</Beauty>
+      <Frags>
+        <li Frag="SmellMeal" />
+      </Frags>
+      <BlockLight>1</BlockLight>
+      <Collider>
+        <Data>
+		[1,1],
+		[7,1],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>-0.45</x>
+            <y>-0.15</y>
+          </li>
+          <li>
+            <x>-0.45</x>
+            <y>0.9</y>
+          </li>
+          <li>
+            <x>0.45</x>
+            <y>1.1</y>
+          </li>
+          <li>
+            <x>0.45</x>
+            <y>-0.1</y>
+          </li>
+          </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0.8" Y="-0.07" Ang="1" Dir="Down" />
+          <li Index="0" X="-0.12" Y="-0.35" Ang="1" Dir="Left" />
+          <li Index="0" X="-0.82" Y="-0.2" Ang="1" Dir="Up" />
+          <li Index="0" X="0" Y="0.82" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Heat>
+        <Value>8</Value>
+        <Radius>4</Radius>
+        <RoomValue>95</RoomValue>
+        <Failing>0.3</Failing>
+        <FailRadius>1</FailRadius>
+      </Heat>
+      <Building>
+        <BePackage>1</BePackage>
+        <RoomKind>Kitchen</RoomKind>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>cook</WorkAnimation>
+        <WorkTexPath>res/Sprs/buildingnew/building_cooktop1b</WorkTexPath>
+        <Orientation>F,B,R</Orientation>
+        <BeMade>
+          <WorkToMake>150</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>8</CostStuffCount>
+        </BeMade>
+        <SnowRenderData>
+          <x>2.9</x>
+          <y>3.75</y>
+          <z>1</z>
+        </SnowRenderData>
+        <Drive>
+          <StuffCategories>
+            <Stuff name="Wood" />
+            <Stuff name="WoodBlock" />
+          </StuffCategories>
+          <CostStuffCount>16</CostStuffCount>
+          <Duration>0.05</Duration>
+          <DriveJustProdece>1</DriveJustProdece>
+          <RateMin>0</RateMin>
+          <RateMax>3</RateMax>
+        </Drive>
+        <ProducePriority>1</ProducePriority>
+        <ProduceKind>Cooking</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_Cake</ThingDef>
+            <Display>Bánh</Display>
+            <Count>8</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Jerky</ThingDef>
+            <Display>Thịt khô</Display>
+            <Count>8</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_PreservedFruit</ThingDef>
+            <Display>Mứt Long Tiên Quả họ Lý</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_HomeFood</ThingDef>
+            <Display>Món ăn thường ngày</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_DeliciousFood</ThingDef>
+            <Display>Món ngon</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_DelicacyFood</ThingDef>
+            <Display>Sơn hào hải vị</Display>
+            <Count>4</Count>
+          </Produce>
+        </Produces>
+      </Building>
+      <Element>
+        <Kind>Huo</Kind>
+        <Value>4</Value>
+        <Radius>2</Radius>
+        <Failing>0.8</Failing>
+        <FailRadius>1</FailRadius>
+      </Element>
+    </ThingDef>
+    <ThingDef Type="Building" Name="StoneMaker" Parent="ProductionBase">
+      <ThingName>Bàn Thợ Đá</ThingName>
+      <Frags>
+        <li Frag="HearTrain" />
+      </Frags>
+      <Desc>Bàn làm việc dùng để mài và cắt các khối đá thô thành gạch đá.</Desc>
+      <TexPath>res/Sprs/buildingnew/building_stonestation1a</TexPath>
+      <TexScale>0.8</TexScale>
+      <SelectAble>1</SelectAble>
+      <CastShadow>1</CastShadow>
+      <Beauty>5</Beauty>
+      <BlockLight>1</BlockLight>
+      <ShadowSize>
+        <x>1</x>
+        <y>0.2</y>
+      </ShadowSize>
+      <Collider>
+        <Data>
+		[1,1],
+		[7,1],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>-0.57</x>
+            <y>-0.46</y>
+          </li>
+          <li>
+            <x>-0.28</x>
+            <y>0.77</y>
+          </li>
+          <li>
+            <x>0.61</x>
+            <y>1.05</y>
+          </li>
+          <li>
+            <x>0.3</x>
+            <y>-0.27</y>
+          </li>
+          </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0.96" Y="0" Ang="1" Dir="Down" />
+          <li Index="0" X="-0.24" Y="-0.36" Ang="1" Dir="Left" />
+          <li Index="0" X="-0.96" Y="0.2" Ang="1" Dir="Up" />
+          <li Index="0" X="0.2" Y="0.7" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <Orientation>F,B,R</Orientation>
+        <BePackage>1</BePackage>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>CutStone</WorkAnimation>
+        <BeMade>
+          <WorkToMake>150</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="WoodBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>16</CostStuffCount>
+        </BeMade>
+        <SnowRenderData>
+          <x>2.95</x>
+          <y>3.8</y>
+          <z>1</z>
+        </SnowRenderData>
+        <SelectProduceStuff>0</SelectProduceStuff>
+        <ProduceKind>StoneWork</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_BrownRockBlock</ThingDef>
+            <Display>Gạch đá nâu</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_GrayRockBlock</ThingDef>
+            <Display>Gạch đá xám</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_MarbleBlock</ThingDef>
+            <Display>Gạch đá cẩm thạch</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_JadeBlock</ThingDef>
+            <Display>Gạch ngọc</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SkyStoneBlock</ThingDef>
+            <Display>Gạch Thiên Trụ Thạch</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_LingStoneBlock</ThingDef>
+            <Display>Gạch Linh Thạch</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_LingCrystalBlock</ThingDef>
+            <Display>Gạch Linh Tinh</Display>
+            <Count>4</Count>
+          </Produce>
+        </Produces>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="WeaponMaker" Parent="ProductionBase">
+      <ThingName>Bàn Rèn Sắt</ThingName>
+      <Frags>
+        <li Frag="HearTrain" />
+      </Frags>
+      <Desc>Bàn làm việc dùng để rèn kim loại thỏi thành các dụng cụ kim loại khác nhau.</Desc>
+      <TexPath>res/Sprs/buildingnew/building_Smithstation1a</TexPath>
+      <TexScale>0.7</TexScale>
+      <BlockLight>1</BlockLight>
+      <SelectAble>1</SelectAble>
+      <CastShadow>1</CastShadow>
+      <Beauty>5</Beauty>
+      <Collider>
+        <Data>
+		[1,1],
+		[1,7],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>0.5</x>
+            <y>-0.3</y>
+          </li>
+          <li>
+            <x>-0.42</x>
+            <y>-0.24</y>
+          </li>
+          <li>
+            <x>-0.46</x>
+            <y>1.17</y>
+          </li>
+          <li>
+            <x>0.41</x>
+            <y>0.71</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0" Y="0" Ang="1" Dir="Down" />
+          <li Index="0" X="-0.28" Y="0.4" Ang="1" Dir="Left" />
+          <li Index="0" X="0.34" Y="0.1" Ang="1" Dir="Up" />
+          <li Index="0" X="0.3" Y="-0.56" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <Orientation>F,B,R</Orientation>
+        <BePackage>1</BePackage>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>iron</WorkAnimation>
+        <BeMade>
+          <WorkToMake>250</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>16</CostStuffCount>
+          <CostItems>
+            <Item name="Item_RoughWoodBlock" count="12" />
+          </CostItems>
+        </BeMade>
+        <SnowRenderData>
+          <x>3.03</x>
+          <y>4.04</y>
+          <z>1</z>
+        </SnowRenderData>
+        <Drive>
+          <StuffCategories>
+            <Stuff name="Wood" />
+            <Stuff name="WoodBlock" />
+          </StuffCategories>
+          <DrivingTexPath>res/Sprs/buildingnew/building_Smithstation1b</DrivingTexPath>
+          <CostStuffCount>15</CostStuffCount>
+          <Duration>0.05</Duration>
+          <DriveJustProdece>1</DriveJustProdece>
+          <RateMin>0</RateMin>
+          <RateMax>3</RateMax>
+        </Drive>
+        <ProducePriority>1</ProducePriority>
+        <ProduceKind>Smithing</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>SP_Bow1</ThingDef>
+            <Display>Cung săn thú</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WeaponBow</ThingDef>
+            <Display>Cung</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WeaponKnife</ThingDef>
+            <Display>Đao</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WeaponLance</ThingDef>
+            <Display>Thương</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WeaponSword</ThingDef>
+            <Display>Kiếm</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WeaponHalbert</ThingDef>
+            <Display>Chùy</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WeaponAxeRing</ThingDef>
+            <Display>Hoàn (Vòng)</Display>
+            <Count>1</Count>
+          </Produce>
+        </Produces>
+      </Building>
+      <Element>
+        <Kind>Huo</Kind>
+        <Value>8</Value>
+        <Radius>3</Radius>
+        <Failing>0.8</Failing>
+        <FailRadius>0</FailRadius>
+      </Element>
+    </ThingDef>
+    <ThingDef Type="Building" Name="Furnace" Parent="ProductionBase">
+      <ThingName>Lò Luyện</ThingName>
+      <Frags>
+        <li Frag="HearTrain" />
+      </Frags>
+      <Desc>Bàn làm việc dùng để nấu chảy quặng kim loại thành kim loại thỏi.</Desc>
+      <TexPath>res/Sprs/buildingnew/building_forge1a</TexPath>
+      <TexScale>1</TexScale>
+      <BlockLight>1</BlockLight>
+      <SelectAble>1</SelectAble>
+      <CastShadow>1</CastShadow>
+      <Beauty>5</Beauty>
+      <Collider>
+        <Data>
+			[1,1],
+			[1,3],
+			[4,0],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>0.5</x>
+            <y>-0.21</y>
+          </li>
+          <li>
+            <x>-0.5</x>
+            <y>-0.22</y>
+          </li>
+          <li>
+            <x>-0.5</x>
+            <y>0.78</y>
+          </li>
+          <li>
+            <x>0.5</x>
+            <y>0.84</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0.5" Y="0.5" Ang="1" Dir="Down" />
+          <li Index="0" X="0.34" Y="-1" Ang="1" Dir="Left" />
+          <li Index="0" X="-0.5" Y="-0.7" Ang="1" Dir="Up" />
+          <li Index="0" X="-0.34" Y="0.2" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <Orientation>F,B,R</Orientation>
+        <SelectProduceStuff>0</SelectProduceStuff>
+        <BePackage>1</BePackage>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>assemble</WorkAnimation>
+        <BeMade>
+          <WorkToMake>250</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>16</CostStuffCount>
+        </BeMade>
+        <SnowRenderData>
+          <x>3.3</x>
+          <y>4.15</y>
+          <z>1</z>
+        </SnowRenderData>
+        <Drive>
+          <StuffCategories>
+            <Stuff name="Wood" />
+            <Stuff name="WoodBlock" />
+          </StuffCategories>
+          <DrivingTexPath>res/Sprs/buildingnew/building_forge1b</DrivingTexPath>
+          <CostStuffCount>15</CostStuffCount>
+          <Duration>0.05</Duration>
+          <DriveJustProdece>1</DriveJustProdece>
+          <RateMin>0</RateMin>
+          <RateMax>3</RateMax>
+        </Drive>
+        <ProduceKind>Smithing</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_IronBlock</ThingDef>
+            <Display>Sắt thỏi</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_CopperBlock</ThingDef>
+            <Display>Đồng lửa thỏi</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SilverBlock</ThingDef>
+            <Display>Hàn tinh thỏi</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_DarksteelBlock</ThingDef>
+            <Display>Huyền thiết thỏi</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_CopperBlock1</ThingDef>
+            <Display>Hỏa tinh thỏi</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SilverBlock1</ThingDef>
+            <Display>Hàn tinh thỏi</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_StarEssenceBlock</ThingDef>
+            <Display>Tinh tủy thỏi</Display>
+            <Count>4</Count>
+          </Produce>
+        </Produces>
+      </Building>
+      <Element>
+        <Kind>Huo</Kind>
+        <Value>8</Value>
+        <Radius>3</Radius>
+        <Failing>0.8</Failing>
+        <FailRadius>0</FailRadius>
+      </Element>
+    </ThingDef>
+    <ThingDef Type="Building" Name="TextileTable" Parent="ProductionBase">
+      <ThingName>Máy Dệt</ThingName>
+      <Frags>
+        <li Frag="HearTrain" />
+      </Frags>
+      <Desc>Bàn làm việc dùng để dệt sợi thành vải vóc, len dạ.</Desc>
+      <TexPath>res/Sprs/buildingnew/building_spinplace1a</TexPath>
+      <TexScale>0.75</TexScale>
+      <BlockLight>1</BlockLight>
+      <SelectAble>1</SelectAble>
+      <CastShadow>1</CastShadow>
+      <Beauty>5</Beauty>
+      <Collider>
+        <Data>
+			[1,1],
+			[3,1],
+			[4,0],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>-0.5</x>
+            <y>-0.14</y>
+          </li>
+          <li>
+            <x>-0.5</x>
+            <y>0.91</y>
+          </li>
+          <li>
+            <x>0.52</x>
+            <y>0.91</y>
+          </li>
+          <li>
+            <x>0.59</x>
+            <y>0</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0.5" Y="0.55" Ang="1" Dir="Down" />
+          <li Index="0" X="0.3" Y="-0.7" Ang="1" Dir="Left" />
+          <li Index="0" X="-0.5" Y="-0.6" Ang="1" Dir="Up" />
+          <li Index="0" X="-0.3" Y="0.55" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <Orientation>F,B,R</Orientation>
+        <BePackage>1</BePackage>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>weave</WorkAnimation>
+        <BeMade>
+          <WorkToMake>150</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="WoodBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>12</CostStuffCount>
+          <CostItems>
+            <Item name="Item_RoughWoodBlock" count="14" />
+          </CostItems>
+        </BeMade>
+        <SnowRenderData>
+          <x>3.2</x>
+          <y>3.91</y>
+          <z>1</z>
+        </SnowRenderData>
+        <ProduceKind>Sew</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_CottonCloth</ThingDef>
+            <Display>Vải (Bông)</Display>
+            <Count>20</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_DeepBlueCloth</ThingDef>
+            <Display>Vải (Xanh đậm)</Display>
+            <Count>20</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_PurpleCloth</ThingDef>
+            <Display>Vải (Tím)</Display>
+            <Count>20</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_YellowCloth</ThingDef>
+            <Display>Vải (Vàng)</Display>
+            <Count>20</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_BlueCloth</ThingDef>
+            <Display>Vải (Xanh)</Display>
+            <Count>20</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_RedCloth</ThingDef>
+            <Display>Vải (Đỏ)</Display>
+            <Count>20</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WhiteCloth</ThingDef>
+            <Display>Vải (Trắng)</Display>
+            <Count>20</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_BlackCloth</ThingDef>
+            <Display>Vải (Đen)</Display>
+            <Count>20</Count>
+          </Produce>
+        </Produces>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="TailorTable" Parent="ProductionBase">
+      <ThingName>Bàn May</Thing</Name>
+      <Frags>
+        <li Frag="HearTrain" />
+      </Frags>
+      <Desc>Bàn làm việc dùng để chế tạo quần áo.</Desc>
+      <TexPath>res/Sprs/buildingnew/building_tailorplace1a</TexPath>
+      <TexScale>0.67</TexScale>
+      <BlockLight>1</BlockLight>
+      <SelectAble>1</SelectAble>
+      <CastShadow>1</CastShadow>
+      <Beauty>5</Beauty>
+      <Collider>
+        <Data>
+			[1,3],
+			[0,4],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>0.45</x>
+            <y>0.55</y>
+          </li>
+          <li>
+            <x>0.33</x>
+            <y>-0.17</y>
+          </li>
+          <li>
+            <x>-0.52</x>
+            <y>0.68</y>
+          </li>
+          <li>
+            <x>-0.31</x>
+            <y>0.85</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="-0.55" Y="0.55" Ang="1" Dir="Down" />
+          <li Index="0" X="0.3" Y="0.4" Ang="1" Dir="Left" />
+          <li Index="0" X="0.5" Y="-0.55" Ang="1" Dir="Up" />
+          <li Index="0" X="-0.25" Y="-0.55" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <WorkTexPath>res/Sprs/buildingnew/building_tailorplace1b</WorkTexPath>
+        <Orientation>F,B,R</Orientation>
+        <BePackage>1</BePackage>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>assemble</WorkAnimation>
+        <BeMade>
+          <WorkToMake>150</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="WoodBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>10</CostStuffCount>
+          <CostItems>
+            <Item name="Item_RoughWoodBlock" count="12" />
+          </CostItems>
+        </BeMade>
+        <SnowRenderData>
+          <x>2.74</x>
+          <y>3.87</y>
+          <z>1</z>
+        </SnowRenderData>
+        <ProducePriority>1</ProducePriority>
+        <ProduceKind>Sew</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_WinterClothes</ThingDef>
+            <Display>Áo dày</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WinterTrousers</ThingDef>
+            <Display>Quần dài dày</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SummerClothes</ThingDef>
+            <Display>Áo mỏng</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SummerTrousers</ThingDef>
+            <Display>Quần mỏng</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SilkClothes</ThingDef>
+            <Display>Áo lụa</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SilkTrousers</ThingDef>
+            <Display>Quần dài lụa</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_PracticeClothes</ThingDef>
+            <Display>Áo tập luyện</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_PracticeTrousers</ThingDef>
+            <Display>Quần tập luyện</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_FormalClothes</ThingDef>
+            <Display>Áo lễ phục</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_FormalTrousers</ThingDef>
+            <Display>Quần lễ phục</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Cape_Nomal1</ThingDef>
+            <Display>Áo choàng vân lửa</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Cape_Nomal2</ThingDef>
+            <Display>Áo choàng vân mây</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Cape_Nomal3</ThingDef>
+            <Display>Áo choàng vân u ám</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Cape_Nomal4</ThingDef>
+            <Display>Áo choàng vân sáng</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Cape_Sp2</ThingDef>
+            <Display>Thiên Hỏa Tẫn Diệt</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Cape_Sp3</ThingDef>
+            <Display>Hàn Vân Đãng Tuyết</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Cape_Sp8</ThingDef>
+            <Display>U Xuy Hóa Ảnh</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Cape_Sp9</ThingDef>
+            <Display>Minh Vũ Hàm Quang</Display>
+            <Count>1</Count>
+          </Produce>
+        </Produces>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="WoodShed" Parent="ProductionBase">
+      <ThingName>Chỗ Chẻ Củi</ThingName>
+      <Frags>
+        <li Frag="HearTrain" />
+      </Frags>
+      <Desc>Gia công gỗ tròn thành gỗ vật liệu, giúp nâng cao đáng kể hiệu suất sử dụng gỗ.</Desc>
+      <TexScale>0.75</TexScale>
+      <TexPath>res/Sprs/buildingnew/building_firewoodplace1a</TexPath>
+      <BlockLight>0</BlockLight>
+      <SelectAble>1</SelectAble>
+      <CastShadow>0</CastShadow>
+      <Beauty>5</Beauty>
+      <Collider>
+        <Data>
+			[3,1],
+			[4,0],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>-0.38</x>
+            <y>0.4</y>
+          </li>
+          <li>
+            <x>0.59</x>
+            <y>0.48</y>
+          </li>
+          <li>
+            <x>0.5</x>
+            <y>0.5</y>
+          </li>
+          <li>
+            <x>-0.58</x>
+            <y>-0.42</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0.114" Y="0.535" Ang="25" Dir="Down" />
+          <li Index="0" X="0.215" Y="-0.68" Ang="1" Dir="Left" />
+          <li Index="0" X="-0.36" Y="-0.54" Ang="1" Dir="Up" />
+          <li Index="0" X="-0.22" Y="0.3" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <BePackage>1</BePackage>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>firewood2</WorkAnimation>
+        <WorkTexPath>res/Sprs/buildingnew/building_firewoodplace1b</WorkTexPath>
+        <Orientation>F,B,R</Orientation>
+        <BeMade>
+          <WorkToMake>30</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="WoodBlock" />
+          </StuffCategories>
+          <CostStuffCount>4</CostStuffCount>
+        </BeMade>
+        <SnowRenderData>
+          <x>3.05</x>
+          <y>3.76</y>
+          <z>1</z>
+        </SnowRenderData>
+        <ProduceKind>CutWood</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_RoughWoodBlock</ThingDef>
+            <Display>Gỗ vật liệu</Display>
+            <Count>5</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_HardWoodBlock</ThingDef>
+            <Display>Gỗ kim tơ</Display>
+            <Count>5</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_ParasolWoodBlock</ThingDef>
+            <Display>Gỗ Ngô Đồng</Display>
+            <Count>5</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_LingWoodBlock</ThingDef>
+            <Display>Gỗ Linh Mộc</Display>
+            <Count>5</Count>
+          </Produce>
+        </Produces>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="MillStone" Parent="ProductionBase">
+      <ThingName>Cối Xay</ThingName>
+      <Frags>
+        <li Frag="HearTrain" />
+      </Frags>
+      <Desc>Gia công lương thực thành bột, giúp dễ bảo quản hơn và tăng hiệu suất sử dụng thực phẩm.</Desc>
+      <TexScale>1</TexScale>
+      <TexPath>res/Sprs/buildingnew/building_millstone1a</TexPath>
+      <BlockLight>1</BlockLight>
+      <SelectAble>1</SelectAble>
+      <CastShadow>1</CastShadow>
+      <Beauty>5</Beauty>
+      <Collider>
+        <Data>
+		[1,1],
+		[3,1],
+		[4,0],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>-0.5</x>
+            <y>-0.35</y>
+          </li>
+          <li>
+            <x>-0.45</x>
+            <y>0.69</y>
+          </li>
+          <li>
+            <x>0.5</x>
+            <y>0.67</y>
+          </li>
+          <li>
+            <x>0.48</x>
+            <y>-0.35</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0.5" Y="0.5" Ang="1" Dir="Down" />
+          <li Index="0" X="0.3" Y="-0.9" Ang="1" Dir="Left" />
+          <li Index="0" X="-0.5" Y="-0.7" Ang="1" Dir="Up" />
+          <li Index="0" X="-0.34" Y="0.25" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <BePackage>1</BePackage>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>assemble</WorkAnimation>
+        <WorkTexPath>res/Sprs/buildingnew/building_millstone1b</WorkTexPath>
+        <Orientation>F,B,R</Orientation>
+        <BeMade>
+          <WorkToMake>150</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>4</CostStuffCount>
+          <CostItems>
+            <Item name="Item_RoughWoodBlock" count="20" />
+          </CostItems>
+        </BeMade>
+        <SnowRenderData>
+          <x>3.3</x>
+          <y>4.13</y>
+          <z>1</z>
+        </SnowRenderData>
+        <ProduceKind>Handwork</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_Flour</ThingDef>
+            <Display>Bột mì</Display>
+            <Count>20</Count>
+          </Produce>
+        </Produces>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="HandWorkTable" Parent="ProductionBase">
+      <ThingName>Bàn Thủ Công</ThingName>
+      <Frags>
+        <li Frag="HearTrain" />
+      </Frags>
+      <Desc>Bàn làm việc dùng để chế tạo các vật dụng thủ công đơn giản.</Desc>
+      <TexScale>0.7</TexScale>
+      <TexPath>res/Sprs/buildingnew/building_ManufacturingStation1a</TexPath>
+      <BlockLight>1</BlockLight>
+      <SelectAble>1</SelectAble>
+      <CastShadow>1</CastShadow>
+      <Beauty>5</Beauty>
+      <Collider>
+        <Data>
+			[3,1],
+			[4,0],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>-0.5</x>
+            <y>0.75</y>
+          </li>
+          <li>
+            <x>0.35</x>
+            <y>0.81</y>
+          </li>
+          <li>
+            <x>0.5</x>
+            <y>0.75</y>
+          </li>
+          <li>
+            <x>-0.3</x>
+            <y>-0.04</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0.55" Y="0.76" Ang="1" Dir="Down" />
+          <li Index="0" X="0.67" Y="-0.6" Ang="1" Dir="Left" />
+          <li Index="0" X="-0.46" Y="-0.4" Ang="1" Dir="Up" />
+          <li Index="0" X="-0.5" Y="0.4" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <BePackage>1</BePackage>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>produce</WorkAnimation>
+        <WorkTexPath>res/Sprs/buildingnew/building_ManufacturingStation1b</WorkTexPath>
+        <Orientation>F,B,R</Orientation>
+        <BeMade>
+          <WorkToMake>150</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="WoodBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>8</CostStuffCount>
+        </BeMade>
+        <SnowRenderData>
+          <x>3.13</x>
+          <y>3.9</y>
+          <z>1</z>
+        </SnowRenderData>
+        <ProducePriority>1</ProducePriority>
+        <ProduceKind>Handwork</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_WeaponWoodBow</ThingDef>
+            <Display>Cung gỗ</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Other_PuppetTest</ThingDef>
+            <Display>Khôi lỗi</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Umbrella</ThingDef>
+            <Display>Ô</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Dice</ThingDef>
+            <Display>Xúc xắc</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SmallBell</ThingDef>
+            <Display>Chuông nhỏ</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Bracelet</ThingDef>
+            <Display>Vòng tay</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Handkerchief</ThingDef>
+            <Display>Khăn tay</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_PerfumeBag</ThingDef>
+            <Display>Túi thơm</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SysAxe</ThingDef>
+            <Display>Rìu</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SysPickaxe</ThingDef>
+            <Display>Cuốc</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SysSickle</ThingDef>
+            <Display>Nông cụ</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SysAcupuncture</ThingDef>
+            <Display>Châm cứu</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_WoodLeftover</ThingDef>
+            <Display>Mảnh gỗ vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_HardWoodLeftover</ThingDef>
+            <Display>Mảnh gỗ kim tơ vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_ParasolWoodLeftover</ThingDef>
+            <Display>Mảnh gỗ Ngô Đồng vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_LingWoodLeftover</ThingDef>
+            <Display>Mảnh gỗ Linh Mộc vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_BrownRockLeftover</ThingDef>
+            <Display>Mảnh đá nâu vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_GrayRockLeftover</ThingDef>
+            <Display>Mảnh đá xám vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_MarbleLeftover</ThingDef>
+            <Display>Mảnh đá cẩm thạch vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_JadeLeftover</ThingDef>
+            <Display>Mảnh ngọc vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SkyStoneLeftover</ThingDef>
+            <Display>Mảnh Thiên Trụ Thạch vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_LingStoneLeftover</ThingDef>
+            <Display>Mảnh Linh Thạch vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_LingCrystalLeftover</ThingDef>
+            <Display>Mảnh Linh Tinh vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_IronRockLeftover</ThingDef>
+            <Display>Mảnh quặng sắt vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_CopperRockLeftover</ThingDef>
+            <Display>Mảnh quặng đồng lửa vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SilverRockLeftover</ThingDef>
+            <Display>Mảnh quặng hàn tinh vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_DarksteelRockLeftover</ThingDef>
+            <Display>Mảnh quặng huyền thiết vụn</Display>
+            <Count>100</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_StarEssenceLeftover</ThingDef>
+            <Display>Mảnh quặng tinh tủy vụn</Display>
+            <Count>100</Count>
+          </Produce>
+        </Produces>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="Well" Parent="ProductionBase">
+      <ThingName>Giếng Nước</ThingName>
+      <Desc>Có thể lấy nước từ đây. Nước trong giếng sạch hơn nước ngoài tự nhiên, do đó ít bị bệnh hơn.</Desc>
+      <Tags>
+        <Tag Name="Water" Level="1" />
+      </Tags>
+      <TexPath>res/Sprs/buildingnew/building_well1a</TexPath>
+      <BlockLight>1</BlockLight>
+      <TexScale>1.1</TexScale>
+      <SelectAble>1</SelectAble>
+      <CastShadow>0</CastShadow>
+      <Beauty>5</Beauty>
+      <BlockLight>0</BlockLight>
+      <Collider>
+        <Data>
+		[0,1,1,4],
+		[0,3,1,4],
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>-0.5</x>
+            <y>-0.1</y>
+          </li>
+          <li>
+            <x>-0.2</x>
+            <y>.8</y>
+          </li>
+          <li>
+            <x>0.5</x>
+            <y>0.9</y>
+          </li>
+          <li>
+            <x>0.3</x>
+            <y>-0.2</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="-0.25" Y="-0.3" Ang="-90" Dir="Down" />
+          <li Index="1" X="-0.25" Y="0.3" Ang="-90" Dir="Down" />
+          <li Index="0" X="0.25" Y="0.3" Ang="-90" Dir="Left" />
+          <li Index="1" X="-0.25" Y="0.3" Ang="-90" Dir="Left" />
+          <li Index="0" X="0.25" Y="-0.3" Ang="-90" Dir="Up" />
+          <li Index="1" X="0.25" Y="0.3" Ang="-90" Dir="Up" />
+          <li Index="0" X="0.25" Y="-0.3" Ang="-90" Dir="Right" />
+          <li Index="1" X="-0.25" Y="-0.3" Ang="-90" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Flammability>
+        <Flammability>0</Flammability>
+        <FlameSpawnThingDef></FlameSpawnThingDef>
+        <FlameSpawnChance>0</FlameSpawnChance>
+        <BurningPoint>5000</BurningPoint>
+      </Flammability>
+      <Building>
+        <WorkTexPath>res/Sprs/buildingnew/building_well1b</WorkTexPath>
+        <Orientation>F,B,R</Orientation>
+        <RoomKind>None</RoomKind>
+        <ShowFree>0</ShowFree>
+        <MaxWorker>3</MaxWorker>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>assemble</WorkAnimation>
+        <BeMade>
+          <WorkToMake>150</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="WoodBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>6</CostStuffCount>
+        </BeMade>
+        <SnowRenderData>
+          <x>3.25</x>
+          <y>4</y>
+          <z>1</z>
+        </SnowRenderData>
+      </Building>
+      <Element>
+        <Kind>Shui</Kind>
+        <Value>5</Value>
+        <Radius>2</Radius>
+        <Failing>0.5</Failing>
+        <FailRadius>0</FailRadius>
+      </Element>
+    </ThingDef>
+    <ThingDef Type="Building" Name="MedicineTable" Parent="ProductionBase">
+      <ThingName>Bàn Bào Chế Thuốc</ThingName>
+      <Frags>
+        <li Frag="HearHeartBeat" />
+      </Frags>
+      <Desc>Bàn làm việc dùng để chế tạo thuốc.</Desc>
+      <TexPath>res/Sprs/buildingnew/building_PharmacyPlace1a</TexPath>
+      <TexScale>0.65</TexScale>
+      <BlockLight>1</BlockLight>
+      <SelectAble>1</SelectAble>
+      <CastShadow>1</CastShadow>
+      <Beauty>5</Beauty>
+      <Collider>
+        <Data>
+			[1,3],
+			[4,0]
+		</Data>
+        <OffsetGroup>
+          <li>
+            <x>0.47</x>
+            <y>0.56</y>
+          </li>
+          <li>
+            <x>0.38</x>
+            <y>-0.36</y>
+          </li>
+          <li>
+            <x>-0.5</x>
+            <y>0.5</y>
+          </li>
+          <li>
+            <x>-0.41</x>
+            <y>0.65</y>
+          </li>
+        </OffsetGroup>
+        <WorkOffset>
+          <li Index="0" X="0.45" Y="0.54" Ang="1" Dir="Down" />
+          <li Index="0" X="0.2" Y="-0.8" Ang="1" Dir="Left" />
+          <li Index="0" X="-0.54" Y="-0.5" Ang="1" Dir="Up" />
+          <li Index="0" X="-0.3" Y="0.4" Ang="1" Dir="Right" />
+        </WorkOffset>
+      </Collider>
+      <Building>
+        <Orientation>F,B,R</Orientation>
+        <BePackage>1</BePackage>
+        <SelectProduceStuff>0</SelectProduceStuff>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <CanMakeRoom>0</CanMakeRoom>
+        <WorkAnimation>produce</WorkAnimation>
+        <BeMade>
+          <WorkToMake>120</WorkToMake>
+          <Quality>0</Quality>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+            <Stuff name="WoodBlock" />
+            <Stuff name="RockBlock" />
+          </StuffCategories>
+          <CostStuffCount>8</CostStuffCount>
+        </BeMade>
+        <SnowRenderData>
+          <x>2.8</x>
+          <y>3.68</y>
+          <z>1</z>
+        </SnowRenderData>
+        <ProduceKind>DrugProduct</ProduceKind>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_Sys_RanSeYu</ThingDef>
+            <Display>Ngọc Nhuộm Màu</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Hemostatics</ThingDef>
+            <Display>Kim Sang Dược</Display>
+            <Count>2</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SmallCycle</ThingDef>
+            <Display>Tiểu Hoàn Đan</Display>
+            <Count>2</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Plaster</ThingDef>
+            <Display>Cao Dán Nối Xương</Display>
+            <Count>2</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Anodyne</ThingDef>
+            <Display>Chỉ Thống Tán</Display>
+            <Count>2</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_StoneEssenceDrug</ThingDef>
+            <Display>Thạch Tủy Tán</Display>
+            <Count>5</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_SilverGrit</ThingDef>
+            <Display>Hàn Tinh Sa</Display>
+            <Count>10</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_CopperGrit</ThingDef>
+            <Display>Hỏa Đồng Sa</Display>
+            <Count>10</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_Laxative</ThingDef>
+            <Display>Thông Tả Tán</Display>
+            <Count>3</Count>
+          </Produce>
+        </Produces>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="Building_YiTui" Parent="ProductionBase">
+      <ThingName>Di Thoát Tiên Nhân</ThingName>
+      <Tags>
+        <Tag Name="_YITUI" Level="1" />
+      </Tags>
+      <TexPath>res\Sprs\buildingnew\building_YTdizuo01</TexPath>
+      <Desc>Di vật còn lại sau khi Tiên nhân phi thăng.</Desc>
+      <TexScale>1</TexScale>
+      <Rate>12</Rate>
+      <Beauty>25</Beauty>
+      <ColliderKind>Slow</ColliderKind>
+      <BlockLight>0</BlockLight>
+      <CastShadow>0</CastShadow>
+      <Collider>
+        <Data>
+		[3],
+		[4],
+		</Data>
+        <Offset>
+          <y>0.03</y>
+        </Offset>
+      </Collider>
+      <Flammability>
+        <Flammability>-1</Flammability>
+        <FlameSpawnThingDef></FlameSpawnThingDef>
+        <FlameSpawnChance>0</FlameSpawnChance>
+        <BurningPoint>5000</BurningPoint>
+      </Flammability>
+      <NotDoTongLing>1</NotDoTongLing>
+      <Building>
+        <NotRandom>1</NotRandom>
+        <RoomKind>AncestorRoom</RoomKind>
+        <NoFengshui>0</NoFengshui>
+        <Perfab>Building/Prefabs/YiTui</Perfab>
+        <BePackage>1</BePackage>
+        <HelperClass>BuildingHelperYiTui</HelperClass>
+        <ProduceKind>Sacrifice</ProduceKind>
+        <WorkAnimation>ketou</WorkAnimation>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_XiangHuo1</ThingDef>
+            <Display>Tế Tam Tài</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_XiangHuo2</ThingDef>
+            <Display>Tế Ngũ Hành</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_XiangHuo3</ThingDef>
+            <Display>Tế Thất Tinh</Display>
+            <Count>9</Count>
+          </Produce>
+        </Produces>
+      </Building>
+      <Harvest>
+        <DropItems>
+          <li>
+            <ThingDef>Item_XianBone</ThingDef>
+            <Count>1</Count>
+            <Rate>1</Rate>
+          </li>
+        </DropItems>
+      </Harvest>
+      <Element>
+        <Kind>None</Kind>
+        <Value>9</Value>
+        <Radius>8</Radius>
+        <Failing>1</Failing>
+        <FailRadius>1</FailRadius>
+      </Element>
+      <Ling>
+        <AddionLing>50</AddionLing>
+        <AddionRadius>9</AddionRadius>
+        <AddionFailing>1</AddionFailing>
+        <AddionFailRadius>1</AddionFailRadius>
+        <Attenuation>0</Attenuation>
+        <Absorption>0</Absorption>
+        <Accommodate>0</Accommodate>
+      </Ling>
+    </ThingDef>
+    <ThingDef Type="Building" Name="Building_YiTui1" Parent="Building_YiTui">
+      <ThingName>Di Thoát Thần Linh</ThingName>
+      <Tags>
+        <Tag Name="_YITUI" Level="1" />
+      </Tags>
+      <TexPath>res\Sprs\buildingnew\building_YTdizuo01</TexPath>
+      <Desc>Di vật còn lại sau khi Thần linh phi thăng.</Desc>
+      <Building>
+        <Produces>
+          <Produce>
+            <ThingDef>Item_XiangHuo4</ThingDef>
+            <Display>Tế Linh Thần</Display>
+            <Count>1</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_XiangHuo5</ThingDef>
+            <Display>Tế Thiên Thần</Display>
+            <Count>4</Count>
+          </Produce>
+          <Produce>
+            <ThingDef>Item_XiangHuo6</ThingDef>
+            <Display>Tế Tôn Thần</Display>
+            <Count>9</Count>
+          </Produce>
+        </Produces>
+      </Building>
+      <Harvest>
+        <DropItems>
+          <li>
+            <ThingDef>Item_XianBoneBall</ThingDef>
+            <Count>1</Count>
+            <Rate>1</Rate>
+          </li>
+        </DropItems>
+      </Harvest>
+      <Element>
+        <Kind>None</Kind>
+        <Value>0</Value>
+        <Radius>1</Radius>
+        <Failing>1</Failing>
+        <FailRadius>1</FailRadius>
+      </Element>
+      <Ling>
+        <AddionLing>0</AddionLing>
+        <AddionRadius>1</AddionRadius>
+        <AddionFailing>1</AddionFailing>
+        <AddionFailRadius>1</AddionFailRadius>
+        <Attenuation>0</Attenuation>
+        <Absorption>0</Absorption>
+        <Accommodate>0</Accommodate>
+      </Ling>
+    </ThingDef>
+  </List>
+</ThingDefs>

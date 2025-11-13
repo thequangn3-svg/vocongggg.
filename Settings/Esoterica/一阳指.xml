@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="2f3b53b6-94e5-4f99-922f-13c108071c4a">
+      <DisplayName>Nhất Dương Chỉ</DisplayName>
+      <EffectDesc>Sau khi vận công, dùng ngón trỏ tay phải điểm huyệt, ngón tay xuất ra có thể chậm hoặc nhanh, khi chậm thì tiêu sái phiêu dật, khi nhanh thì nhanh như chớp giật, và điểm trúng không sai một li. Khi giao đấu với kẻ địch, vừa có thể áp sát điểm huyệt địch, vừa có thể từ xa lướt nhanh tới, vừa chạm liền rời, vừa tấn công liền lui, là diệu thuật vô thượng để khắc địch và bảo vệ bản thân. Nhưng sử dụng Nhất Dương Chỉ cực kỳ hao tổn tinh thần, nếu sử dụng liên tục, nhẹ thì mất hết công lực, nặng thì mất mạng. Hiệu quả: Tăng cường đáng kể uy lực thuật pháp, nhưng tiêu hao cũng rất lớn, tăng hiệu suất, chất lượng và tốc độ của công việc trị liệu, nhưng tiêu hao nhiều tinh lực hơn. Tăng mạnh giới hạn cấp độ chiến đấu và giới hạn cấp độ thuật pháp, học được chiến đấu pháp thuật -- Nhất Dương Chỉ.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Skill</Type>
+      <Modifier>31ba235f-c542-49b6-b94d-cd8100eeaa5f</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Nhất Dương Chỉ</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

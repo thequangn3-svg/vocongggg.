@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="a42f3a36-c3a3-4b9d-a202-9ff3fca8d97a">
+      <DisplayName>易筋經</DisplayName>
+      <Desc>增加護御能力，心境穩定悻，大量增加基礎靈氣最大值。增加受傷恢復能力。</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,1,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills />
+      <Properties>
+        <li Name="NpcFight_ShieldConversionRate" AddP="0" AddV="0" BAddP="0" BAddV="0.5" Type="3" />
+        <li Name="NpcFight_ShieldConversionRateAddP" AddP="0" AddV="0" BAddP="0.15" BAddV="0" Type="4" />
+        <li Name="MindStateBaseValue" AddP="0" AddV="50" BAddP="0" BAddV="0" Type="1" />
+        <li Name="SpeedOfMindStateCoefficient" AddP="0.5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcLingMaxValue" AddP="0" AddV="0" BAddP="0" BAddV="500" Type="3" />
+        <li Name="RecoveryPower" AddP="10" AddV="0" BAddP="0" BAddV="0" Type="2" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

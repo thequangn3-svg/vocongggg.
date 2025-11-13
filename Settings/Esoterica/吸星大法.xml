@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="3df84de9-7ea5-4855-9fb7-03da6bbbdf49">
+      <DisplayName>Hấp Tinh Đại Pháp</DisplayName>
+      <EffectDesc>Hấp Tinh Đại Pháp có nguồn gốc từ phái Tiêu Dao đời Bắc Tống, là sự kết hợp giữa "Bắc Minh Thần Công" và "Hóa Công Đại Pháp". Khi tu luyện, cần phải tán hết nội lực của bản thân trước, khiến Đan Điền "thường như thùng rỗng, luôn giống như thung sâu", sau đó mới hút nội lực của người khác, tán vào toàn bộ kinh mạch. Công pháp này tuy có thể nhanh chóng tăng cường công lực, nhưng do không thể dung hợp nội lực khác chủng loại, nên tồn tại nguy cơ nội lực phản phệ. Hiệu quả: Tăng 500 giá trị Linh Khí cơ bản, tăng đáng kể tốc độ hấp thu Linh Khí. Giới hạn cấp độ Cảm Khí (Khí Cảm), Thuật Pháp Nguyên Linh (Soul) +1, sát thương gây ra chuyển hóa thành giá trị Linh Khí của pháp bảo, tăng thêm một phân thân.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>b1cdb15c-258e-4160-bad9-5d65034304cd</Modifier>
+	  <GodSoulCount>1</GodSoulCount>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Magics>
+			<li>Hấp Tinh Đại Pháp</li>
+		</Magics>
+		<SpecialAbility>
+			     <Ability Kind="HitAddRecovery" fParam1="0.3"  Desc="10% sát thương gây ra sẽ được bổ sung thành Linh Khí cho pháp bảo."/>
+		</SpecialAbility>
+    </Esoterica>
+  </List>
+</Esotericas>

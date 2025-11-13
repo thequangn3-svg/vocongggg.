@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="5a7b9c92-d6ff-4be2-95a0-22b1bb243b0b">
+      <DisplayName>Tung Sơn Kiếm Pháp</DisplayName>
+      <EffectDesc>Với cốt lõi là "Tung Sơn Thập Tam Thái Bảo", chiêu thức khai mở lớn và đóng lại lớn (rộng rãi và mạnh mẽ), giỏi chiến đấu quần thể và trận pháp, phong cách sắc bén tàn độc. Hiệu quả: Tăng uy lực pháp bảo, quy mô trận pháp và khả năng chịu tải (phụ tải) của trận pháp. Học được kỹ năng chiến đấu -- Thập Thất Kiếm Nhanh Chậm.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan2</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>98afcb72-08e3-4ad3-ace8-35c8969ec9cf</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Thập Thất Kiếm Nhanh Chậm</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

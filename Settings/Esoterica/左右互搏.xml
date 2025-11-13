@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="22fda05a-2ad1-40f1-9ceb-103850caa7ce">
+      <DisplayName>Song Thủ Hỗ Bác Thuật</DisplayName>
+      <EffectDesc>Song Thủ Hỗ Bác Thuật bề ngoài trông như "trò hề trẻ con", thực chất là thiết kế khéo léo của Kim Dung về mối quan hệ "võ học và tâm tính" – nó không chỉ là công phu, mà còn là một cảnh giới cao cấp cần phải "phản phác quy chân" (trở về với sự chất phác ban đầu) mới có thể nắm bắt được, xứng đáng là công phu "sức mạnh mềm" sáng tạo nhất trong thế giới võ hiệp. Hiệu quả: Tăng đáng kể tốc độ học tập, tăng mười cấp độ chiến đấu, thêm một ô pháp bảo, mất đi một nửa Ngộ Tính. Tăng thêm 4 Nguyên Thần (Phân Thần).</EffectDesc>
+      <Difficulty>15</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>9dd8c7d3-322f-4279-8a0a-6eab6a24f306</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>0.5</DropRate>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

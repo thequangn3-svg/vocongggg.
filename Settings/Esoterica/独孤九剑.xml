@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="026b66c0-3ec8-4326-8456-4f36b6e30968">
+      <DisplayName>Độc Cô Cửu Kiếm</DisplayName>
+      <EffectDesc>Độc Cô Cửu Kiếm đánh bại chiêu thức hữu hình bằng sự vô chiêu. Nó ra đòn sau nhưng nhập trước, chỉ tập trung tấn công mà không phòng ngự, và không bị ràng buộc bởi nội lực. Để nắm vững nó đòi hỏi sự lĩnh ngộ (Ngộ Tính) cực lớn. Nó bao gồm chín thức: "Tổng Quyết Thức", "Phá Kiếm Thức", "Phá Đao Thức", "Phá Thương Thức", "Phá Tiên Thức", "Phá Sách Thức", "Phá Chưởng Thức", "Phá Tiễn Thức", và "Phá Khí Thức"—có khả năng khắc chế mọi võ công dưới thiên hạ.
+ Hiệu quả: Tăng cường uy lực pháp bảo; cấp hai kỹ năng hỗ trợ chiến đấu (giúp tăng uy lực pháp bảo và thuật pháp); thêm hai Nguyên Thần (Phân Thần); tăng đáng kể tốc độ học tập.</EffectDesc>
+      <Difficulty>30</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>79c5418a-79c8-4524-97fc-2380094adc25</Modifier>
+	  <GodSoulCount>2</GodSoulCount>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Cửu Kiếm - Phá Kiếm Thức</li>
+			<li>Cửu Kiếm - Phá Khí Thức</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="c3af40e0-077f-4622-a4b5-dfb179538d1a">
+      <DisplayName>Lăng Ba Vi Bộ</DisplayName>
+      <EffectDesc>Trong chiến đấu, người tu luyện nhờ vào cách di chuyển độc đáo của nó, có thể dễ dàng né tránh các đòn tấn công của kẻ địch, khiến chiêu thức của kẻ địch khó lòng trúng đích. Ngay cả khi đối mặt với sự bao vây của nhiều người, cũng có thể luồn lách tự do giữa đám đông, như vào chốn không người. Hiệu quả: Tăng giá trị tiềm hành (ẩn nấp), tốc độ di chuyển trên bản đồ, tốc độ di chuyển, xác suất né tránh trong chiến đấu.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Qi</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>32b3a697-3a4c-4297-bff0-e9fb3b7b12ee</Modifier>
+      <ProduceMode>
+        <InitialUnlock>1</InitialUnlock>
+        <WorldDrop>1</WorldDrop>
+        <DanFormula>
+        </DanFormula>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

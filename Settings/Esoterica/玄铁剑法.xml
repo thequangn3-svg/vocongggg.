@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="fedade6d-5bbc-4f46-862c-52e4530d2554">
+      <DisplayName>Huyền Thiết Kiếm Pháp</DisplayName>
+      <EffectDesc>“Trọng kiếm vô phong, đại xảo bất công” (Kiếm nặng không sắc, khéo léo lớn không dùng kỹ xảo) là yếu quyết của Huyền Thiết Kiếm Pháp, cảnh giới này vượt xa mọi chiêu kiếm khéo léo trên thế gian. Nó nhấn mạnh lấy nội lực sâu dày làm nền tảng, thông qua phương thức kết hợp nhu kình và cương kình làm một để phát huy uy lực của trọng kiếm. Khi dùng kiếm, chiêu kiếm càng bình thường vô kỳ lại càng khó chống đỡ, ví dụ như thẳng kiếm đâm tới, chỉ cần sức mạnh cường mãnh, uy lực sẽ vượt xa các chiêu kiếm biến hóa kỳ diệu. Hiệu quả: Tăng giới hạn cấp độ chiến đấu. Tăng uy lực pháp bảo và giá trị Linh Khí pháp bảo, số lượng pháp bảo -2, tăng giá trị Linh Khí cơ bản và khả năng hộ vệ (phòng ngự). Học được Áo Nghĩa Trọng Kiếm - Trọng Kiếm Vô Phong, Đại Xảo Bất Công (tăng uy lực pháp bảo, sẽ đứt cánh tay phải, hướng về cảm xúc/hoài niệm).</EffectDesc>
+      <Difficulty>20</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>eea3e71e-40aa-4510-8b61-b2d926ff0259</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Skills>
+			<li>Trọng Kiếm Vô Phong - Đại Xảo Bất Công</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

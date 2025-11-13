@@ -1,0 +1,33 @@
+<FightSkills><List>
+
+	<Skill Name="亢龙有悔">
+		<DisplayName>亢龙有悔</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>800</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>1800</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>90023</MissileEffect>
+		<HitEffect>400001</HitEffect>
+		<BombEffect>400001</BombEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>1</p2>
+			<p3>1</p3>
+			<p4>1</p4>
+		</Missile>
+		<Speed>105</Speed>
+			<Shake>85</Shake>
+			<BombRadius>85</BombRadius>
+	</Skill>
+	
+	
+</List></FightSkills>

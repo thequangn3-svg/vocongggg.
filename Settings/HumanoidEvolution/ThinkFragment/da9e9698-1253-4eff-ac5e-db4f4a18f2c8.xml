@@ -1,0 +1,31 @@
+﻿<!--  -->
+
+<Defs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <List>
+    <Def Name="da9e9698-1253-4eff-ac5e-db4f4a18f2c8" Parent="Scene_Template">
+      <NotRandom>1</NotRandom>
+      <Type>Scene</Type>
+      <Tag>Mod</Tag>
+      <DisplayName>通用五维</DisplayName>
+      <Level>1</Level>
+      <FeatureTag>Rationality</FeatureTag>
+      <FeatureValue>1</FeatureValue>
+      <Properties>
+        <li>
+          <PName>IntelligenceSkillEXPConstant</PName>
+          <Addv>0</Addv>
+          <Addp>1</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+      </Properties>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="10" Exp="0" Type="2" />
+      </Skills>
+      <BaseFive>5.4,5.1,5.1,5.7,5.3</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>-2147483648</DownMod>
+    </Def>
+  </List>
+</Defs>

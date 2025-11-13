@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="2ee01cc0-64f3-4fb4-abf4-8277afe21fd0">
+      <DisplayName>Thiếu Lâm Cửu Dương Công</DisplayName>
+      <EffectDesc>Phái Thiếu Lâm đã dung hợp nó vào Thất Thập Nhị Tuyệt Kỹ, khiến các công phu ngoại gia cương mãnh càng thêm nội lực hùng hậu. Đặc điểm của nó là cương mãnh hùng hậu, chú trọng kết hợp nội lực và ngoại công, dùng Cửu Dương Chân Khí tăng cường sát thương và lực xuyên thấu của ngoại công, thể hiện phong cách cương kiện迅猛 (mạnh mẽ và nhanh chóng) của võ học Thiếu Lâm, luyện đến cảnh giới cao có được sự tinh diệu của cương nhu bổ sung, kiêm cả lực tấn công và phòng ngự mạnh mẽ.
+Hiệu quả: Tăng 5% uy lực pháp thuật và pháp bảo cơ bản, tăng một phần mười (10%) Căn Cốt và Ngộ Tính.</EffectDesc>
+      <Difficulty>5</Difficulty>
+      <StarLevel>1</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan1</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>6b22674a-fc5b-4d50-a68b-46539276060d</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="2252e19c-8ce7-4d18-b379-8cf278412d66">
+      <DisplayName>纯阳无极功</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills />
+      <Properties>
+        <li Name="NpcLingMaxValue" AddP="0" AddV="100000" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcLingMaxValue" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="PainTolerance" AddP="0" AddV="10" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcFight_ShieldConversionRate" AddP="0" AddV="0" BAddP="0.15" BAddV="0" Type="4" />
+        <li Name="NpcFight_ShieldConversionRateAddP" AddP="0" AddV="0" BAddP="0.15" BAddV="0" Type="4" />
+		<li Name="LingAbsorbSpeed" AddP="30"/>
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="b4b7edfc-8daf-4dc7-9ac3-83a3b4639a2c">
+      <DisplayName>Thuần Dương Vô Cực Công</DisplayName>
+      <EffectDesc>Công pháp này nhấn mạnh tu luyện cả nội và ngoại, kết hợp giữa tĩnh và động. Nó bao gồm rèn luyện bên trong (Nội Luyện) Ngũ Tạng Lục Phủ, cũng như rèn luyện bên ngoài (Ngoại Luyện) gân cốt và da thịt. Thông qua luyện tập lâu dài việc hít, vận hành, giữ và thở ra khí, kết hợp với các động tác cơ thể và bài tập đập (đánh) cụ thể, nó có thể xua tan bệnh tật, tăng cường chính khí (khí lực sinh mệnh), chữa lành vết thương và bệnh tật, đồng thời giúp người luyện chịu được các đòn đánh từ bên ngoài.
+ Hiệu quả: Tăng giá trị lá chắn (Hộ Thuẫn) cơ bản và phần trăm lá chắn thêm 15%, tăng đáng kể khả năng chịu đau, và cung cấp một lượng lớn linh lực. Học được kỹ năng chiến đấu: Lực Phách Hoa Sơn.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>2252e19c-8ce7-4d18-b379-8cf278412d66</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Skills>
+			<li>Lực Phách Hoa Sơn</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

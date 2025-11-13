@@ -1,0 +1,155 @@
+<FightSkills><List>
+	<Skill Name="太岳三青峰"><!--伤害技能基础模板 --> 
+		<DisplayName>太岳三青峰</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>300</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>800</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>Target</SelectType>
+		<MissileEffect>24</MissileEffect>
+		<HitEffect>26</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+		<Speed>3500</Speed>
+			<Shake>50000</Shake>
+			<BombRadius>6500</BombRadius>
+	</Skill>
+	<Skill Name="泰山十八盘"><!--伤害技能基础模板 --> 
+		<DisplayName>泰山十八盘</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>300</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>800</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>LowLing</SelectType>
+		<MissileEffect>300001</MissileEffect>
+		<HitEffect>11</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+		<Speed>3500</Speed>
+			<Shake>50000</Shake>
+			<BombRadius>6500</BombRadius>
+	</Skill>
+	<Skill Name="Returning Wind and Falling Geese Sword"><!--伤害技能基础模板 --> 
+		<DisplayName>Returning Wind and Falling Geese Sword</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>300</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>800</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>LowLing</SelectType>
+		<MissileEffect>300001</MissileEffect>
+		<HitEffect>1</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+		<Speed>3500</Speed>
+			<Shake>50000</Shake>
+			<BombRadius>6500</BombRadius>
+	</Skill>
+	<Skill Name="泰山十八盘"><!--伤害技能基础模板 --> 
+		<DisplayName>泰山十八盘</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>300</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>800</Value>
+		<Shape>Missile</Shape>
+		<SelectType>Target</SelectType>
+		<MissileEffect>26</MissileEffect>
+		<HitEffect>64</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+		<Speed>3500</Speed>
+			<Shake>50000</Shake>
+			<BombRadius>6500</BombRadius>
+	</Skill>
+	<Skill Name="快慢十七剑"><!--伤害技能基础模板 --> 
+		<DisplayName>快慢十七剑</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>300</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>800</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>LowLing</SelectType>
+		<MissileEffect>300001</MissileEffect>
+		<HitEffect>5</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+		<Speed>3500</Speed>
+			<Shake>50000</Shake>
+			<BombRadius>6500</BombRadius>
+	</Skill>
+	<Skill Name="平沙落雁">
+		<DisplayName>平沙落雁</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Tu</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>5</CD>
+		<LingCost>100</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>350</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Aoe</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>33</HitEffect>
+		<BombEffect>3</BombEffect>
+	</Skill>
+</List></FightSkills>

@@ -1,0 +1,33 @@
+<FightSkills><List>
+
+	<Skill Name="Rambling">
+		<DisplayName>Rambling</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>10</CD>
+		<LingCost>800</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>2800</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>200000</MissileEffect>
+		<HitEffect>200000</HitEffect>
+		<BombEffect>200000</BombEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>1</p2>
+			<p3>1</p3>
+			<p4>1</p4>
+		</Missile>
+		<Speed>35</Speed>
+			<Shake>55</Shake>
+			<BombRadius>55</BombRadius>
+	</Skill>
+	
+	
+</List></FightSkills>

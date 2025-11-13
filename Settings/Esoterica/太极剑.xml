@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="582cda24-fa8f-4b88-bbed-607b224ef018">
+      <DisplayName>Thái Cực Kiếm</DisplayName>
+      <EffectDesc>Thái Cực Kiếm nhấn mạnh lấy ý điều khiển kiếm, biến hóa khôn lường, vô cùng vô tận. Cân bằng lực kiếm giữa cương và nhu, vừa cần có mặt nhẹ nhàng linh hoạt để hóa giải đòn tấn công của đối thủ, lại vừa cần có mặt cương mãnh sắc bén để giáng đòn chí mạng vào thời điểm thích hợp. Thông qua việc vận dụng khéo léo sức mạnh từ cổ tay, cánh tay và cơ thể, dung hợp hai loại lực cương nhu lại với nhau, đạt được hiệu quả tấn công và phòng ngự tốt nhất. Hiệu quả: Giảm hai ô pháp bảo, tăng cực lớn uy lực pháp bảo, khả năng đẩy lùi, khả năng chống đỡ (kháng đòn) và tốc độ xoay chuyển của pháp bảo. Học được chiến đấu pháp thuật -- Tam Hoàn Sáo Nguyệt.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>bef05552-df62-4896-bd0f-09b68818c3ee</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+      </ProduceMode>
+	   <Skills>
+			<li>Tam Hoàn Sáo Nguyệt</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

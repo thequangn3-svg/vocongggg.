@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="9dd8c7d3-322f-4279-8a0a-6eab6a24f306">
+      <DisplayName>左右互搏术</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,-5,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Fight" Level="10" LevelOver="0" Type="1" />
+      </Skills>
+      <Properties>
+        <li Name="IntelligenceSkillEXPConstant" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoNum" AddP="0" AddV="1" BAddP="0" BAddV="0" Type="1" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

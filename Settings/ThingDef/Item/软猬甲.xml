@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+  <List>
+    <ThingDef Type="Item" Name="fc204126-feaa-4ff8-9ea1-3fa5aeed1d66" Parent="WanJie_OtherEquipBase">
+      <ThingName>Nhuyễn Vĩ Giáp</ThingName>
+      <Rate>1</Rate>
+      <Desc>Áo giáp bảo vệ thân thể của Hoàng Dung trong "Anh Hùng Xạ Điêu", được dệt từ sợi vàng và dây mây ngàn năm, đao thương bất nhập, mềm mại như quần áo, có thể mặc sát người, nhiều lần cứu Hoàng Dung thoát khỏi nguy hiểm.
+Hiệu quả trang bị: Tăng khả năng hộ thể (phòng ngự) và khả năng thích nghi nhiệt độ.</Desc>
+      <TexPath>res/Sprs/object/object_yaoshourenpi01</TexPath>
+      <Color>666666</Color>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <Item Kind="Equipment">
+        <BeMade>
+          <CostStuffCount>1</CostStuffCount>
+          <CostItems>
+            <Item name="Item_YaoLeather1" count="100" />
+          </CostItems>
+          <StuffCategories>
+            <Stuff name="Leather" />
+          </StuffCategories>
+        </BeMade>
+        <Equip>
+          <Modifier>5981c232-4fd1-4e1d-9412-90686f11e265</Modifier>
+        </Equip>
+      </Item>
+      <CostStuffCount>1</CostStuffCount>
+      <Light>
+        <Color>666666</Color>
+      </Light>
+      <ProduceMode>
+        <ProduceBuildings>
+          <li>
+            <Building>TailorTable</Building>
+            <Count>1</Count>
+          </li>
+          <li>
+            <Building>HandWorkTable</Building>
+            <Count>1</Count>
+          </li>
+        </ProduceBuildings>
+      </ProduceMode>
+    </ThingDef>
+  </List>
+</ThingDefs>

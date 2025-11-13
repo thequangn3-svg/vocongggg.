@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="ab8c8bd5-b968-411b-8d4c-9ccc2eaa1bf5">
+      <DisplayName>Thất Thương Quyền</DisplayName>
+      <EffectDesc>Võ công đỉnh cấp của phái Không Động, thuộc tầng lớp võ học thượng thừa, có uy lực và tính độc đáo cao, nhưng do điều kiện tu luyện hà khắc và có tác dụng phụ lớn, hiệu quả thực tế bị ảnh hưởng nhiều bởi trình độ nội lực của người sử dụng. Bảy chỗ bị Thất Thương Quyền làm tổn thương là Âm Dương nhị khí và Ngũ Tạng tương ứng với Ngũ Hành Kim, Mộc, Thủy, Hỏa, Thổ trong cơ thể con người. Cụ thể: Tim thuộc Hỏa, Phổi thuộc Kim, Thận thuộc Thủy, Lá lách (Tỳ) thuộc Thổ, Gan thuộc Mộc, cộng thêm Âm, Dương nhị khí, tổng cộng là "Thất Thương".
+Hiệu quả: Tu luyện sẽ gây tổn thương toàn thân, giảm mỗi chỉ số trong Ngũ Duy đi một phần mười (10%), đổi lại sức chiến đấu mạnh mẽ, tăng đáng kể uy lực pháp bảo và thuật pháp, giảm tâm cảnh. Học được chiến đấu pháp thuật -- Thất Thương Quyền.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Skill</Type>
+      <Modifier>42ab4d96-4611-4afe-a95a-58bff467bc1d</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+      </ProduceMode>
+	  <Skills>
+			<li>Thất Thương Quyền</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

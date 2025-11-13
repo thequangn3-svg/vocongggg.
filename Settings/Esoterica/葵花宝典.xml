@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="40390b75-e3a0-49d3-94be-da45f2a97fe2">
+      <DisplayName>Quỳ Hoa Bảo Điển</DisplayName>
+      <EffectDesc>Đây là một bộ bí kíp võ lâm cực kỳ âm hiểm độc địa, ngay ở phần mở đầu đã yêu cầu người tu luyện "muốn luyện công này, trước hết phải tự cung". Người tu luyện có thể nhanh chóng trở thành tuyệt thế cao thủ, khả năng nâng cao tốc độ kiếm pháp và thân pháp là cực lớn. Người luyện thường có thân pháp nhanh nhẹn quỷ dị, chiêu thức khó lường, tốc độ nhanh đến mức khiến đối thủ không kịp nhìn ra sơ hở, cho dù thấy được sơ hở cũng không kịp phản kích. Nhận được hiệu quả (Dương Căn - Đã Mất), tăng đáng kể giá trị Linh Khí cơ bản, tốc độ di chuyển, tốc độ di chuyển trên bản đồ. Tăng tốc độ xoay chuyển và tốc độ bay của pháp bảo, thêm 1 Nguyên Thần (Phân Thần).</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>bc76cd6e-9561-4bb5-b638-e8b56d505905</Modifier>
+	  <GodSoulCount>1</GodSoulCount>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <MyTreasure>1</MyTreasure>
+    </Esoterica>
+  </List>
+</Esotericas>

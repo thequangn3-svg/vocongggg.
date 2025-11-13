@@ -1,0 +1,39 @@
+﻿<!--  -->
+
+<Defs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <List>
+    <Def Name="12eba73d-2e4b-40e9-bff1-38b2566a9078" Parent="Emotion_Template">
+      <NotRandom>1</NotRandom>
+      <Type>Emotion</Type>
+      <Tag>Mod</Tag>
+      <DisplayName>变异</DisplayName>
+      <Level>1</Level>
+      <FeatureTag>Perception</FeatureTag>
+      <FeatureValue>1</FeatureValue>
+      <Properties>
+        <li>
+          <PName>WorldMapFlySpeedAddP</PName>
+          <Addv>0</Addv>
+          <Addp>5</Addp>
+          <Type>2</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>VisionRadius</PName>
+          <Addv>50</Addv>
+          <Addp>0</Addp>
+          <Type>1</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+      </Properties>
+      <Skills>
+        <li Name="Qi" Level="0" LevelOver="5" Exp="0" Type="2" />
+      </Skills>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>-2147483648</DownMod>
+    </Def>
+  </List>
+</Defs>

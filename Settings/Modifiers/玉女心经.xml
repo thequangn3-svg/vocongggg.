@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="5396cc58-85e2-450d-9554-46d960755f53">
+      <DisplayName>玉女心经</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,1,0,1</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Qi" Level="5" LevelOver="0" Type="1" />
+      </Skills>
+      <Properties>
+        <li Name="NpcLingMaxValue" AddP="2" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_SpellPowerAddP" AddP="8" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoRepelResistanceAddV" AddP="0" AddV="1" BAddP="0" BAddV="0" Type="1" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="bc76cd6e-9561-4bb5-b638-e8b56d505905">
+      <DisplayName>葵花宝典</DisplayName>
+      <Desc>极大提升法宝的灵活性，增加修炼者移动速度和基础灵气值。提高战斗等级上限。</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+	  <BanBodyParts>
+			<li>Genitals</li>
+		</BanBodyParts>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="5" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_FabaoFlySpeedAddP" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="MoveSpeed" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcLingMaxValue" AddP="0" AddV="0" BAddP="0" BAddV="500" Type="3" />
+        <li Name="NpcFight_FabaoTurnSpeedAddP" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+		 <li Name="NpcFight_FightSkillSoul" AddP="0" AddV="1" BAddP="0" BAddV="0" Type="1" />
+		  <li Name="WorldMapFlySpeedAddP" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

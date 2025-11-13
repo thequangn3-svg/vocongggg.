@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="ce3b439d-f49b-4fb6-be8c-dc73575abd7e">
+      <DisplayName>Tùng Phong Kiếm Pháp</DisplayName>
+      <EffectDesc>Mạnh mẽ như Tùng, nhanh chóng như Phong, chú trọng nhanh và mạnh, đi theo một mạch linh hoạt khéo léo. Kiếm pháp vừa có sự cương mãnh, vừa có sự nhẹ nhàng linh hoạt, chiêu thức lấy thẳng tới thẳng lui làm chủ, chú trọng tốc độ và sức mạnh của kiếm, khiến đối thủ khó lòng chống đỡ thông qua các đòn tấn công nhanh và chiêu kiếm biến hóa khôn lường. Hiệu quả: Tăng uy lực pháp bảo, tốc độ bay và tốc độ xoay chuyển của pháp bảo, học được kỹ năng -- (Mông quay về phía sau) Bình Sa Lạc Nhạn (thức).</EffectDesc>
+      <Difficulty>5</Difficulty>
+      <StarLevel>1</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan1</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>d6d6f09c-7a44-405f-ad91-296b2f0f7334</Modifier>
+      <ProduceMode>
+        <InitialUnlock>1</InitialUnlock>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+        <DanFormula>
+        </DanFormula>
+      </ProduceMode>
+	  <Skills>
+			<li>Bình Sa Lạc Nhạn</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

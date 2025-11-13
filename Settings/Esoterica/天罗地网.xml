@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="e43f3095-c829-476e-b0d6-9beacb01b5a9">
+      <DisplayName>Thiên La Địa Võng</DisplayName>
+      <EffectDesc>Môn võ công này không nổi trội về nội lực hùng hậu, mà lấy tốc độ thủ pháp làm chính, khi thi triển thì kín kẽ vô cùng, uy lực không kém gì khi có kiếm trong tay. Nó không chỉ là kỹ năng nhập môn bắt buộc đối với đệ tử Cổ Mộ, mà còn hàm chứa các yếu tố võ học đa dạng như khinh công, chưởng pháp, nội lực, v.v.
+Hiệu quả: Thêm một ô pháp bảo, tăng tốc độ di chuyển và tốc độ di chuyển trên bản đồ, tăng phạm vi cảm nhận (Phạm Vi Cảm Tri). Học được phương pháp luyện chế bí bảo -- Ngọc Phong Châm.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan1</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>3bfc4b01-6cec-4dc7-b5a5-fae008fcb51f</Modifier>
+      <ProduceMode>
+        <InitialUnlock>1</InitialUnlock>
+        <WorldDrop>1</WorldDrop>
+        <DanFormula>
+        </DanFormula>
+      </ProduceMode>
+	  <Fabaos>
+			<li>Ngọc Phong Châm</li>
+		</Fabaos>
+    </Esoterica>
+  </List>
+</Esotericas>

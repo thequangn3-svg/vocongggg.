@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="74f874c1-3e69-4bf2-9c40-2f735732c7bf">
+      <DisplayName>Tiểu Vô Tướng Công</DisplayName>
+      <EffectDesc>Tiểu Vô Tướng Công tinh vi sâu xa, lấy nó làm nền tảng có thể vận dụng võ công của mọi nhà mọi phái. Chỉ cần người luyện có công pháp này, lại biết chiêu thức của võ công khác, là có thể dựa vào uy lực của nó để mô phỏng tuyệt học của người khác, thậm chí còn hơn cả bản gốc, người chưa từng học công pháp này rất khó phân biệt. Ví dụ, Cưu Ma Trí từng dùng Tiểu Vô Tướng Công thúc đẩy các chiêu thức Thiếu Lâm như Bát Nhã Chưởng, Ma Ha Chỉ, Đại Kim Cương Quyền, chấn động cả trường. Hiệu quả: Có thể mô phỏng toàn bộ chiêu thức tinh diệu của võ công trong tiểu thuyết võ hiệp Kim Dung, Thuật Pháp Nguyên Linh (Soul) +1, tăng phạm vi cảm nhận (Phạm Vi Cảm Tri), tăng giá trị Linh Khí tối đa.</EffectDesc>
+      <Difficulty>30</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>bc1f32c1-5620-41b7-9e92-879f78208c0c</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>1</DropRate>
+      </ProduceMode>
+	  <Magics>
+			<li>Sinh Tử Phù</li>
+			<li>Dịch Cân Tẩy Tủy</li>
+		</Magics>
+		<Skills>
+			<li>Trọng Kiếm Vô Phong - Đại Xảo Bất Công</li>
+			<li>Thương Dương Kiếm</li>
+			<li>Thiếu Thương Kiếm</li>
+			<li>Quan Xung Kiếm</li>
+			<li>Thiếu Trạch Kiếm</li>
+			<li>Trung Xung Kiếm</li>
+			<li>Thiếu Xung Kiếm</li>
+			<li>Kháng Long Hữu Hối</li>
+			<li>Cửu Âm Thần Trảo</li>
+			<li>Thác Nê Đái Thủy</li>
+			<li>Liệt Dương Hộ Thể</li>
+			<li>Thái Huyền Thổ Nạp Thuật</li>
+			<li>Tử Hà Thần Công</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

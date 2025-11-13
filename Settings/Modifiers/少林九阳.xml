@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="6b22674a-fc5b-4d50-a68b-46539276060d">
+      <DisplayName>少林九阳功</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,1,0,1,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="1" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_FabaoPowerAddP" AddP="0.05" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoPowerAddP" AddP="200" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="MindStateBaseValue" AddP="0" AddV="5" BAddP="0" BAddV="0" Type="1" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

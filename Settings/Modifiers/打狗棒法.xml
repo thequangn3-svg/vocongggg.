@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="55920653-6d02-41aa-814e-bbc69b4d438a">
+      <DisplayName>打狗棒法</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,1</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills />
+      <Properties>
+        <li Name="NpcFight_FabaoTurnSpeedAddP" AddP="2" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoFlySpeedAddP" AddP="2" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoTrailingLengthAddP" AddP="2" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoLingRecoverAddP" AddP="0.5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoPowerAddP" AddP="10" AddV="0" BAddP="0" BAddV="0" Type="2" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="be4fc480-827d-4000-b17f-ac1fe5223ce7">
+      <DisplayName>Thiên Sơn Lục Dương Chưởng</DisplayName>
+      <EffectDesc>Võ công của phái Tiêu Dao, là một trong số ít những chưởng pháp cương mãnh của phái Tiêu Dao. Hiệu quả: Tăng cường căn bản uy lực pháp bảo và uy lực thuật pháp, Thuật Pháp Nguyên Linh (Soul) +1, số lượng pháp bảo +2. Ghi chép có bí pháp Sinh Tử Phù có thể ép buộc kẻ địch bị đánh bại gia nhập phe ta, ngay cả đại năng và nhân vật quan trọng cũng có thể chiêu dụ (phản bội).</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>b92dd759-d29b-4c70-b591-0575d4d5973e</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Magics>
+			<li>Sinh Tử Phù</li>
+		</Magics>
+	  
+    </Esoterica>
+  </List>
+</Esotericas>

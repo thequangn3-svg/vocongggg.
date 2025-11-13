@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="14054dff-a4e3-488e-a63c-da55b2ab8662">
+      <DisplayName>Cửu Dương Thần Công</DisplayName>
+      <EffectDesc>Có thể nâng cao nội lực của người tu luyện lên cực đại, khiến nội lực hùng hậu sâu dày, sinh sôi không ngừng, cung cấp nguồn năng lượng hỗ trợ dồi dào cho người tu luyện, có thể duy trì chiến đấu cường độ cao trong thời gian dài. Sau khi tiêu hao nội lực, người tu luyện có khả năng hồi phục với tốc độ cực nhanh, ngay cả trong trường hợp liên tục tác chiến hoặc nội lực tổn hao lớn, cũng có thể bổ sung nhanh chóng, duy trì sức chiến đấu. Hiệu quả: Tăng giới hạn cấp độ Cảm Khí (Khí Cảm), Hộ Thể, tăng giá trị lá chắn Linh Khí (Linh Lực Hộ Thuẫn), nhận được lượng lớn Linh Lực, tăng tốc độ hấp thụ Linh Khí. Học được kỹ năng hộ thể chiến đấu -- "Liệt Dương Hộ Thể". Tăng nhẹ tốc độ học tập.</EffectDesc>
+      <Difficulty>20</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>076611b5-5050-4c52-bd78-e9efaed7858a</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Skills>
+			<li>Liệt Dương Hộ Thể</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

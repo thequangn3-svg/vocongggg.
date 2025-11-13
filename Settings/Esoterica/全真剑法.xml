@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="be5cef46-c0b0-43dc-b99d-33c4bf90e608">
+      <DisplayName>Toàn Chân Kiếm Pháp</DisplayName>
+      <EffectDesc>Gồm có bảy bảy bốn mươi chín thức (49 thức), mỗi chiêu ngoài kiếm pháp, tay trái còn ẩn chứa chỉ pháp và thủ pháp cầm nã (bắt giữ). Thế kiếm đi đến như điện, bóng người tiến lùi như gió, chú trọng thủ trong có công, trước hết đứng vững ở thế bất bại, sau đó mới tìm cách tấn công địch. Hiệu quả: Tăng nhẹ uy lực pháp bảo và khả năng đẩy lùi của pháp bảo.</EffectDesc>
+      <Difficulty>5</Difficulty>
+      <StarLevel>1</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan1</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>7d06f11a-90c6-4c97-b5c1-ead89b2f02b5</Modifier>
+      <ProduceMode>
+        <InitialUnlock>1</InitialUnlock>
+        <WorldDrop>1</WorldDrop>
+        <DanFormula>
+        </DanFormula>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

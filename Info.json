@@ -1,0 +1,16 @@
+{
+"Name":"Bí kíp Thế giới Võ hiệp Kim Dung",
+"DisplayName":"Bí kíp Thế giới Võ hiệp Kim Dung",
+"GameVersion":1.268,
+"Version":2.4,
+"Desc":"[Tác giả]\r\n    Đông Li\r\n[Giới thiệu]\r\nĐã thêm các bí kíp võ công đỉnh cao từ tiểu thuyết võ hiệp Kim Dung. Thuộc loại sách đơn độc, nhưng có bổ sung nhiều kỹ năng chiến đấu và kỹ năng chức năng, hiện có: Bắc Minh Thần Công (né tránh, tốc độ di chuyển trên bản đồ), Độc Cô Cửu Kiếm (tăng cường thuật pháp ngự khí), Hấp Tinh Đại Pháp (hồi linh khí khi tấn công), Dịch Cân Kinh (ổn định tâm cảnh, tốc độ hồi phục vết thương, tăng linh khí), Thiên Sơn Lục Dương Chưởng (kỹ năng Sinh Tử Phù có thể phản lại kẻ mạnh và nhân vật quan trọng), Quỳ Hoa Bảo Điển (cắt 'cái đó' đổi lấy linh khí, tốc độ di chuyển, tính linh hoạt của pháp bảo), Lục Mạch Thần Kiếm (kỹ năng thuật pháp), Giáng Long Thập Bát Chưởng (bí bảo Ỷ Thiên Kiếm Đồ Long Đao), Ám Nhiên Tiêu Hồn Chưởng (thuật pháp), Cửu Âm Chân Kinh (tăng cường chỉ số cơ bản), Tịch Tà Kiếm Pháp (tấn công ngự khí cực cao, cắt 'cái đó' đổi lấy linh khí, tốc độ di chuyển), Huyền Thiết Kiếm Pháp (mất cánh tay phải, giảm pháp bảo, sát thương ngự khí tối đa), Huyết Đao Kinh (tấn công ngự khí, bí bảo Huyết Đao), Lăng Ba Vi Bộ (tốc độ di chuyển, tốc độ di chuyển trên bản đồ, giá trị ẩn nấp, né tránh), Thần Chiếu Công (phép hồi sinh, tăng cường chỉ số cơ bản, tăng tốc độ tu luyện), Liên Thành Quyết (tăng cường chỉ số), Tiểu Vô Tương Công (học được kỹ năng bí kíp khác), Ngũ Nhạc Phái Kiếm Pháp (tuyệt chiêu tiêu biểu), Tùng Phong Kiếm Pháp (thức Bình Sa Lạc Nhạn), Thái Huyền Kinh (hồi linh khí, tăng cường chỉ số cơ bản), Tử Hà Thần Công (hồi mana), Ngọc Nữ Tâm Kinh (Song Kiếm Hợp Bích), Tiên Thiên Công (tăng cường nhận được Tinh Nguyên, tu luyện nhập định), Toàn Chân Kiếm Pháp, Thái Cực Quyền (thuật pháp, công thủ toàn diện), Thái Cực Kiếm (ngự khí, nặng về phòng thủ), Nhất Dương Chỉ (sát thương thuật pháp), Nhất Khí Hóa Tam Thanh (ngự khí, thuật pháp), Thiên La Địa Võng (bí bảo Ngọc Phong Châm, Thiên Lang Đinh tăng cường), Song Thủ Hỗ Bác (ô pháp bảo, số lượng phân thân), Không Minh Quyền (giảm đạo hạnh, lá chắn, tấn công pháp thuật).\nĐã thêm các Luân Hồi Giả sau: Đông Li, Vương Trùng Dương, Âu Dương Phong, Hồng Thất, Đoàn Trí Hưng, Hoàng Dược Sư, Quách Tĩnh, Dương Quá, Kiều Phong, Hư Trúc, Đoàn Dự, Cưu Ma Trí, Hoàng Dung, Tiểu Long Nữ, Trương Vô Kỵ, Lệnh Hồ Xung, Nhậm Doanh Doanh\nĐã thêm các trang bị sau: Huyền Thiết Kiếm, Thánh Hỏa Lệnh, Kim Xà Kiếm, Đả Cẩu Bổng, Nhuyễn Ngụy Giáp. Tăng chỉ số cơ bản của tộc Nhân, để không quá yếu trong chế độ Cửu Kiếp. Vẫn đang được cập nhật, có thể nhận được thông qua công cụ chỉnh sửa, đào khoáng mở rương đá, chọn bí kíp cao cấp khi bắt đầu, hoặc tính toán được Cổ Thư Bí Văn bằng Đại Diễn Thần Toán trong game. Tỷ lệ rơi vẫn cao, cũng tùy thuộc vào may mắn. Mọi người còn thích bí kíp võ hiệp nào nữa? Có thể để lại lời nhắn, tôi sẽ cân nhắc thêm vào, tiện thể nói ra hiệu ứng của nó. Nội dung chi tiết hơn sẽ tập trung vào trải nghiệm trong trò chơi.\n",
+"Author":"Đông Li",
+"UIPackage":null,
+"ID":"3451096010",
+"Flag":-650758304,
+"Tags":["Công Pháp","Tuyệt Kỹ","Loại Trừ Cảnh Giới Thiên Đạo"],
+"IncreasedDesc":"Cập nhật: Cân bằng chỉ số",
+"IsInsideCreat":false,
+"Previews":[],
+"ParentModInfo":null
+}

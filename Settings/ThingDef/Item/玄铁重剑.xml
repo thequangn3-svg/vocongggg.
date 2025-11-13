@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+  <List>
+    <ThingDef Type="Item" Name="9cb70347-1de4-4717-8b72-beb740429ce4" Parent="WanJie_KnifeBase">
+      <ThingName>Huyền Thiết Trọng Kiếm</ThingName>
+      <Rate>1</Rate>
+      <Desc>Thanh kiếm của Dương Quá trong "Thần Điêu Hiệp Lữ", nguyên thuộc về Độc Cô Cầu Bại, nặng đến tám mươi mốt cân, trọng kiếm không có lưỡi, đại xảo bất công (cái khéo lớn nằm ở chỗ không dụng công), đại diện cho cảnh giới cao nhất của võ học, sau này được đúc lại thành Ỷ Thiên Kiếm và Đồ Long Đao.
+Hiệu quả trang bị: Tăng uy lực pháp bảo, khả năng kháng bị đẩy lùi và hiệu quả đẩy lùi của pháp bảo.</Desc>
+      <TexPath>res/Sprs/object/object_weaponjian01</TexPath>
+      <Color>000000</Color>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <Item Lable="Weapon" Kind="Equipment">
+        <BeMade>
+          <CostStuffCount>1</CostStuffCount>
+          <CostItems>
+            <Item name="Item_DarksteelBlock" count="100" />
+            <Item name="Item_ParasolWood" count="1" />
+          </CostItems>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+          </StuffCategories>
+        </BeMade>
+        <Equip>
+          <Damage>20</Damage>
+          <AttackSpeed>0.3</AttackSpeed>
+          <AttackRange>15</AttackRange>
+          <ModPath>Mod/Prop/Weapon/weapon_jian7</ModPath>
+          <WeaponKind>Sword</WeaponKind>
+          <Modifier>8b563175-2e9f-451d-b3eb-31eaaf19e759</Modifier>
+        </Equip>
+      </Item>
+      <CostStuffCount>1</CostStuffCount>
+      <Light>
+        <Color>000000</Color>
+      </Light>
+      <ProduceMode>
+        <ProduceBuildings>
+          <li>
+            <Building>WeaponMaker</Building>
+            <Count>1</Count>
+          </li>
+        </ProduceBuildings>
+      </ProduceMode>
+    </ThingDef>
+  </List>
+</ThingDefs>

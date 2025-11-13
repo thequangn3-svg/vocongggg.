@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="b92dd759-d29b-4c70-b591-0575d4d5973e">
+      <DisplayName>天山六陽掌</DisplayName>
+      <Desc>增加戰鬥等級上限，法寶數量，基礎法寶威力和術法威力。</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="10" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_SpellPowerAddP" AddP="0" AddV="0" BAddP="0.25" BAddV="0" Type="4" />
+        <li Name="NpcFight_FabaoNum" AddP="0" AddV="2" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcFight_FabaoPowerAddP" AddP="0" AddV="0" BAddP="0.25" BAddV="0" Type="4" />
+		 <li Name="NpcFight_FightSkillSoul" AddP="0" AddV="1" BAddP="0" BAddV="0" Type="1" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

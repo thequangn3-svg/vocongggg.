@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="8b563175-2e9f-451d-b3eb-31eaaf19e759">
+      <DisplayName>玄铁重剑</DisplayName>
+      <MaxStack>1</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Sync>1</Sync>
+      <FromModifier>2640e2e1-6802-4f01-a467-0ac8ffba19c2</FromModifier>
+      <Skills>
+        <li Name="Fabao" Level="0" LevelOver="1" Type="2" />
+        <li Name="Fight" Level="0" LevelOver="1" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_FabaoPowerAddP" AddP="15" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoRepelDistanceAddV" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoRepelResistanceAddV" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+      </Properties>
+      <CustItemType>OtherEquip</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

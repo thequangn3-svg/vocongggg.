@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="c753982e-83d9-4c55-8259-5970ed31885a">
+      <DisplayName>Cửu Âm Chân Kinh</DisplayName>
+      <EffectDesc>Tác giả là Hoàng Thường, ông đã lĩnh ngộ võ học khi khắc in Đạo Tàng, viết thành cuốn sách này để trả thù kẻ địch. Sách chia làm hai quyển: Thượng quyển là nền tảng nội công, như Bắc Đẩu Đại Pháp, Dịch Cân Đoán Cốt Chương, v.v.; Hạ quyển là các chiêu thức võ công, như Thôi Tâm Chưởng, Cửu Âm Bạch Cốt Trảo, v.v. Hiệu quả: Tăng tối đa giá trị Linh Khí cơ bản, tăng uy lực thuật pháp và uy lực pháp bảo, tăng tốc độ học tập. Học được kỹ năng: Cửu Âm Thần Trảo.</EffectDesc>
+      <Difficulty>20</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>6063d52a-956c-4c61-8766-b133f04c217f</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Cửu Âm Thần Trảo</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

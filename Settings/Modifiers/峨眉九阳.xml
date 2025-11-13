@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="731c38a6-8174-42f6-a2a6-774bb2c49251">
+      <DisplayName>峨眉九阳功</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,1,1</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="DouFa" Level="0" LevelOver="1" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_FightSkillSoul" AddP="0" AddV="1" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcFight_FabaoFlySpeedAddP" AddP="1" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoTurnSpeedAddP" AddP="1" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoLingRecoverK" AddP="0.5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoNum" AddP="0" AddV="1" BAddP="0" BAddV="0" Type="1" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

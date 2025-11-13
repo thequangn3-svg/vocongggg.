@@ -1,0 +1,52 @@
+﻿<!--  -->
+
+<Defs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <List>
+    <Def Name="6ea2986d-c03d-43c9-b9a9-a96a242e6779" Parent="Target_Template">
+      <NotRandom>1</NotRandom>
+      <Type>Target</Type>
+      <Tag>Mod</Tag>
+      <DisplayName>神雕</DisplayName>
+      <Level>1</Level>
+      <FeatureTag>Cognition</FeatureTag>
+      <FeatureValue>1</FeatureValue>
+      <Properties>
+        <li>
+          <PName>BodyPratice_BodyStrong</PName>
+          <Addv>1</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPratice_QuenchingSpeed</PName>
+          <Addv>1</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartAtk_EquptMaxCount</PName>
+          <Addv>1</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+        <li>
+          <PName>BodyPractice_SuperPartDef_EquptMaxCount</PName>
+          <Addv>1</Addv>
+          <Addp>0</Addp>
+          <Type>0</Type>
+          <BAddp>0</BAddp>
+          <BAddv>0</BAddv>
+        </li>
+      </Properties>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>-2147483648</DownMod>
+    </Def>
+  </List>
+</Defs>

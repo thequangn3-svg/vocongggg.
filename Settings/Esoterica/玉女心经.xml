@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="de491de3-9810-4a44-8aa2-7c89cda3a648">
+      <DisplayName>Ngọc Nữ Tâm Kinh</DisplayName>
+      <EffectDesc>Do Tổ sư phái Cổ Mộ là Lâm Triều Anh sáng tạo ra. Bà và Vương Trùng Dương vốn là tình nhân, sau vì nhiều lý do mà không thể ở bên nhau. Lâm Triều Anh ẩn cư trong cổ mộ, để khắc chế võ công của phái Toàn Chân, đồng thời dung hợp cả tình cảm và quan niệm hôn nhân của bà dành cho Vương Trùng Dương, đã sáng chế ra 《Ngọc Nữ Tâm Kinh》. Môn võ công này chí âm chí nhu, chú trọng dùng chiêu thức khéo léo và nội lực để hóa giải đòn tấn công của đối thủ, lấy tĩnh chế động, hậu phát chế nhân (ra đòn sau nhưng thắng người).
+Hiệu quả: Tăng giá trị Linh Khí, khả năng chống đỡ (kháng đòn) của pháp bảo, tăng mười phần trăm (10%) mỗi chỉ số Mị Lực và Cơ Duyên. Tăng uy lực thuật pháp, học được thuật pháp chiến đấu -- Ngọc Nữ Tố Tâm Kiếm.</EffectDesc>
+      <Difficulty>8</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan2</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>5396cc58-85e2-450d-9554-46d960755f53</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	    <Skills>
+			<li>Ngọc Nữ Tố Tâm Kiếm</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

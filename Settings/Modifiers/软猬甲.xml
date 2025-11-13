@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="5981c232-4fd1-4e1d-9412-90686f11e265">
+      <DisplayName>软猬甲</DisplayName>
+      <MaxStack>1</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Sync>1</Sync>
+      <FromModifier>eeafa39a-dfaa-497d-925a-f60c2d1c1b06</FromModifier>
+      <Skills>
+        <li Name="Barrier" Level="1" LevelOver="0" Type="1" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_ShieldConversionRate" AddP="0" AddV="0.5" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcFight_ShieldConversionRateAddP" AddP="0" AddV="0.5" BAddP="0" BAddV="0" Type="1" />
+        <li Name="ToleranceTMin" AddP="0" AddV="50" BAddP="0" BAddV="0" Type="1" />
+        <li Name="ToleranceTMax" AddP="0" AddV="50" BAddP="0" BAddV="0" Type="1" />
+      </Properties>
+      <CustItemType>OtherEquip</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

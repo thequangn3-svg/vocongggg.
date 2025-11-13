@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="38177e2b-a768-4a0b-9823-d6e9e4e9ee58">
+      <DisplayName>Ám Nhiên Tiêu Hồn Chưởng</DisplayName>
+      <EffectDesc>"Không gì đau lòng hơn sự ly biệt." Môn chưởng pháp này không chú trọng vào chiêu thức; điểm cốt lõi của nó nằm ở trạng thái tâm lý của người luyện. Dương Quá đã sáng tạo ra nó bằng cách tích hợp kiến thức và sự lĩnh ngộ của mình trong suốt thời gian ly biệt với Tiểu Long Nữ, sau khi đã trải qua nỗi đau sâu sắc của tương tư và chia ly. Để thi triển, người luyện phải đồng bộ với trạng thái tâm lý đặc biệt đó. Nếu trạng thái tâm lý không phù hợp, uy lực của nó sẽ bị giảm đi rất nhiều.
+ Hiệu quả: Giảm đáng kể tính ổn định của tâm lý, giảm giá trị cơ bản của tâm cảnh, tăng uy lực thuật pháp, và thêm 4 điểm Nguyên Linh thuật pháp. Học được kỹ năng: Lòng Vòng (Rambling).</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Skill</Type>
+      <Modifier>23b970f9-0cc0-4ec7-8348-c801c610b19a</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Lòng Vòng</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

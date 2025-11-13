@@ -1,0 +1,29 @@
+﻿<Magics><List>
+	
+	<Magic Name="神照功" Type="Class">
+
+		<DisplayName>神照功</DisplayName>
+
+		<Desc>可复活任何角色</Desc>
+
+		<Icon>res\Sprs\ui\icon_tongxiu01</Icon>
+
+		<TargetDesc>请选择已死亡或弥留的角色</TargetDesc>
+		
+		<Param1>2</Param1><!--消耗时间-->
+
+		<SelectMode>Single</SelectMode>
+
+		<SelectTarget>Npc</SelectTarget>
+
+		<Ani>chuangong1</Ani>
+
+		<ClassName>Magic_GodResurrectionA</ClassName>
+
+		<CostLing>10</CostLing>
+
+	</Magic>
+
+
+
+</List></Magics>

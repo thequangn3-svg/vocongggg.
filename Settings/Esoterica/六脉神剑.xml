@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="39bb0306-586e-4681-bee3-da1bcefd52d0">
+      <DisplayName>Lục Mạch Thần Kiếm</DisplayName>
+      <EffectDesc>Võ học tối cao của Đoàn thị Đại Lý, do Hoàng đế khai quốc Đại Lý là Đoàn Tư Bình sáng tạo ra. Đây là một kỹ thuật dùng nội lực chứa ở đầu ngón tay kích phát ra ngoài không khí, di chuyển với tốc độ cực nhanh, có chất mà không có hình, khi xuất kiếm kiếm khí nhanh như điện chớp, mãnh liệt vô cùng, dùng khí mà thành kiếm giết người vô hình, được coi là vô địch trong các loại kiếm. Hiệu quả: Tăng uy lực thuật pháp, Thuật Pháp Nguyên Linh (Soul) +1. Học được bí thuật: Thương Dương Kiếm (đơn thể) Thiếu Thương Kiếm (quần thể) Quan Xung Kiếm (thu hoạch/kết liễu) Thiếu Trạch Kiếm (thu hoạch/kết liễu) Trung Xung Kiếm (quần thể) Thiếu Xung Kiếm (thu hoạch/kết liễu)</EffectDesc>
+      <Difficulty>30</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Skill</Type>
+      <Modifier>77057499-ede4-45bf-905f-e6ff64c12a99</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Skills>
+			<li>Thương Dương Kiếm</li>
+			<li>Thiếu Thương Kiếm</li>
+			<li>Quan Xung Kiếm</li>
+			<li>Thiếu Trạch Kiếm</li>
+			<li>Trung Xung Kiếm</li>
+			<li>Thiếu Xung Kiếm</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

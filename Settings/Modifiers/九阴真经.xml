@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="6063d52a-956c-4c61-8766-b133f04c217f">
+      <DisplayName>九阴真经</DisplayName>
+      <Desc>增加基础灵气最大值，术法威力和法宝威力，增加学习速度。</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Qi" Level="0" LevelOver="5" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcLingMaxValue" AddP="0" AddV="0" BAddP="0" BAddV="500" Type="3" />
+        <li Name="NpcFight_FabaoPowerAddP" AddP="0" AddV="0" BAddP="0.15" BAddV="0" Type="4" />
+        <li Name="NpcFight_SpellPowerAddP" AddP="0" AddV="0" BAddP="0.15" BAddV="0" Type="4" />
+        <li Name="IntelligenceSkillEXPConstant" AddP="3" AddV="0" BAddP="0" BAddV="0" Type="2" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

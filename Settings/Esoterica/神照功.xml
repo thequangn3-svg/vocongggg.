@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="195e5cae-daac-43ea-be8d-04cdddb1f77b">
+      <DisplayName>Thần Chiếu Công</DisplayName>
+      <EffectDesc>Là pháp môn nội công có uy lực mạnh nhất và huyền diệu nhất thiên hạ, ngưỡng cửa tu luyện thấp (có thể học từ thời kỳ Luyện Khí), có thể giúp người tu luyện sở hữu nội lực hùng hậu sâu dày, hơn nữa nội lực âm dương hòa hợp, thuần hậu lâu dài. Có công hiệu thần kỳ giúp cải tử hoàn sinh, có thể kích hoạt sinh mệnh lực của cơ thể con người, cứu sống người khi chưa hoàn toàn chết. Hiệu quả: Tăng Ngũ Duy (năm chỉ số cơ bản) lên một phần mười (10%), tăng giá trị lá chắn (Hộ Thuẫn) cơ bản, giá trị Linh Khí và giá trị Linh Khí cơ bản, tăng giới hạn cấp độ Cảm Khí (Khí Cảm), cấp độ chiến đấu và cấp độ hộ thể. Tăng tốc độ tu luyện cơ bản. Học được bí thuật: Thần Chiếu Công, có thể hồi sinh bất kỳ sinh vật nào đã chết hoặc đang hấp hối.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Qi</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>d1e2808c-eff1-4317-a857-681dfcee90ed</Modifier>
+      <ProduceMode>
+        <InitialUnlock>1</InitialUnlock>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+        <DanFormula>
+        </DanFormula>
+      </ProduceMode>
+	   <Magics>
+			<li>Thần Chiếu Công</li>
+		</Magics>
+    </Esoterica>
+  </List>
+</Esotericas>

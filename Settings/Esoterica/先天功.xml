@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="eb59ae8b-ed21-4ded-94bb-07142d0dda8a">
+      <DisplayName>Tiên Thiên Công</DisplayName>
+      <EffectDesc>Tiên Thiên Công là công pháp "Tính Mệnh Song Tu" của Đạo gia, thuộc phương pháp luyện khí hô hấp của Đạo gia. Nó chú trọng vào việc kích phát Tiên Thiên Chân Khí tiềm ẩn trong cơ thể con người, loại chân khí này bắt nguồn từ sức mạnh kỳ diệu của sinh mệnh, tiềm tàng trong kinh mạch huyệt vị của mỗi người. Người tu luyện thông qua rèn luyện tinh thần và thể xác một cách khổ cực có thể kích phát nó ra, hóa thành nội lực, từ đó phát huy uy lực mạnh mẽ. Công pháp này luyện đến cảnh giới cao, có thể kích hoạt siêu năng lực tiềm ẩn của cơ thể, không chỉ có ưu thế lớn trong chiến đấu mà còn có công hiệu chữa bệnh, trị thương, hóa giải hung khí, v.v.
+Hiệu quả: Tăng mạnh giá trị Linh Khí cơ bản từ căn nguyên, tăng uy lực cơ bản của pháp bảo và thuật pháp, tăng giá trị tiềm năng (Tiềm Lực Trị), tăng tỷ lệ chuyển hóa Tinh Nguyên. Học được thần thông -- Tiên Thiên Thổ Nạp (hấp thu Linh Khí xung quanh), Tiên Thiên Công (ngồi thiền tu luyện tăng tu vi). Tăng thêm một phân thân.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>2cf9be12-9b78-4e03-b46e-d8d631c1bbb1</Modifier>
+      <ProduceMode>
+        <InitialUnlock>1</InitialUnlock>
+        <WorldDrop>1</WorldDrop>
+        <DanFormula>
+        </DanFormula>
+      </ProduceMode>
+	   <GodSoulCount>1</GodSoulCount>
+	   <Magics>
+			<li>Tiên Thiên Công</li>
+			<li>Tiên Thiên Thổ Nạp</li>
+		</Magics>
+    </Esoterica>
+  </List>
+</Esotericas>

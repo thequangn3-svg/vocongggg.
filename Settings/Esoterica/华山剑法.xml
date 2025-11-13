@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="c928cdaa-922c-4e80-93d4-4b4630378f01">
+      <DisplayName>Hoa Sơn Kiếm Pháp</DisplayName>
+      <EffectDesc>Với cốt lõi là "Kiếm Khí Hợp Nhất", chiêu thức cân bằng cả cương và nhu, vừa có sự trầm ổn của "Chính Khí" Hoa Sơn, lại vừa có sự biến hóa nhẹ nhàng linh hoạt. Hiệu quả: Tăng uy lực pháp bảo. Học được kỹ năng chiến đấu -- Thái Nhạc Tam Thanh Phong.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan2</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>f29e05be-ecf8-4ebd-831b-937c0a27cd91</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Thái Nhạc Tam Thanh Phong</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

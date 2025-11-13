@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="d9e551ea-732d-44d9-90cc-63e4dd9df580">
+      <DisplayName>Đả Cẩu Bổng Pháp</DisplayName>
+      <EffectDesc>Đả Cẩu Bổng Pháp là tuyệt kỹ gia truyền của Cái Bang trong tiểu thuyết võ hiệp Kim Dung, chỉ truyền cho bang chủ kế nhiệm. Nó được xếp ngang hàng với Giáng Long Thập Bát Chưởng, là hai môn võ công tối cao của Cái Bang. Phương pháp dùng bổng này được xác định bởi các nguyên tắc "nhanh chóng, chính xác, khéo léo và linh hoạt". Với các chiêu thức dùng gậy linh hoạt và luôn thay đổi, nó khắc chế đối thủ—đặc biệt xuất sắc trong việc lật ngược tình thế trong các tình huống bất lợi. Ngay cả khi đối đầu với kẻ địch có kỹ năng cao, các chiêu thức của nó vẫn khó nắm bắt và khó lường.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>None</Type>
+      <Modifier>55920653-6d02-41aa-814e-bbc69b4d438a</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

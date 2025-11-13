@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="31359187-8e51-47c2-85a9-7ce117196d50">
+      <DisplayName>衡山剑法</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Art" Level="30" LevelOver="0" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_FabaoPowerAddP" AddP="0" AddV="5" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcFight_FabaoTrailingLengthAddP" AddP="0.1" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoTurnSpeedAddP" AddP="0.2" AddV="0" BAddP="0" BAddV="0" Type="2" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

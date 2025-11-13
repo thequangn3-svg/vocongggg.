@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="d1e2808c-eff1-4317-a857-681dfcee90ed">
+      <DisplayName>神照功</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>1,1,1,1,1</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Qi" Level="0" LevelOver="5" Type="2" />
+        <li Name="Barrier" Level="0" LevelOver="5" Type="2" />
+        <li Name="Fight" Level="0" LevelOver="5" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0" AddV="0" BAddP="1" BAddV="0" Type="4" />
+		<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0" AddV="0" BAddP="0" BAddV="1" Type="4" />
+        <li Name="NpcLingMaxValue" AddP="0" AddV="0" BAddP="1" BAddV="0" Type="4" />
+        <li Name="FatigueRecoveryConstant" AddP="0" AddV="0" BAddP="0.5" BAddV="0" Type="4" />
+        <li Name="NpcFight_ShieldConversionRateAddP" AddP="0" AddV="0.5" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcFight_ShieldConversionRateAddP" AddP="0" AddV="0.5" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcLingMaxValue" AddP="0" AddV="0" BAddP="0" BAddV="25" Type="3" />
+		<li Name="LingAbsorbSpeed" AddP="3"/>
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

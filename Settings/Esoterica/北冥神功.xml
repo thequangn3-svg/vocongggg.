@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="3516f76e-a523-46b6-9155-152507617cba">
+      <DisplayName>Bắc Minh Thần Công</DisplayName>
+      <EffectDesc>Là một tuyệt kỹ của phái Tiêu Dao, nó có thể hấp thu nội lực của người khác và chuyển hóa thành Bắc Minh Chân Khí mang thuộc tính Âm Dương kết hợp. Nội lực đã hấp thu có thể điều khiển tùy ý, ban cho sức mạnh to lớn khi thi triển võ học của các môn phái khác. Hơn nữa, khi đã luyện thành, nó giúp người luyện miễn nhiễm với độc dược và ban cho khả năng phòng ngự siêu việt. Hiệu quả: Tăng tuổi thọ 500 năm, tăng cường khả năng phòng ngự và hiệu suất hấp thu khí, và tăng giá trị linh khí.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>God</GLevel>
+      <Element>None</Element>
+      <Type>Gong</Type>
+      <Modifier>0e40a443-af29-4f45-8164-c6ca905f02d7</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	  <Magics>
+			<li>Bắc Minh Thần Công</li>
+		</Magics>
+    </Esoterica>
+  </List>
+</Esotericas>

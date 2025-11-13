@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="79c5418a-79c8-4524-97fc-2380094adc25">
+      <DisplayName>独孤九剑</DisplayName>
+      <Desc>增加法宝威力和战斗等级上限。提高法宝回灵速度。提高悟性和机缘各一成。</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,1,1</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="5" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_FabaoPowerAddP" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_FabaoLingRecoverAddP" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+		<li Name="IntelligenceSkillEXPConstant" AddP="5"/>
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

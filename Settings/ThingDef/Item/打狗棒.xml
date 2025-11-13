@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+  <List>
+    <ThingDef Type="Item" Name="37996c1d-733a-4474-aa63-d3e7596ed80b" Parent="WanJie_LanceBase">
+      <ThingName>Đả Cẩu Bổng</ThingName>
+      <Rate>1</Rate>
+      <Desc>Tín vật của Bang chủ Cái Bang trong "Anh Hùng Xạ Điêu" và "Thần Điêu Hiệp Lữ", nhẹ nhàng linh hoạt, tượng trưng cho quyền uy của Cái Bang, khi phối hợp với Đả Cẩu Bổng Pháp thì uy lực vô tận.
+Hiệu quả trang bị: Tăng mạnh khả năng kết trận và khả năng đấu pháp.</Desc>
+      <TexPath>res/Sprs/object/object_jiankonggu01</TexPath>
+      <Color>66ff00</Color>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <Item Lable="Weapon" Kind="Equipment">
+        <BeMade>
+          <CostStuffCount>1</CostStuffCount>
+          <CostItems>
+            <Item name="Item_ParasolWood" count="1" />
+            <Item name="Item_JadeEssence" count="10" />
+          </CostItems>
+          <StuffCategories>
+            <Stuff name="WoodBlock" />
+          </StuffCategories>
+        </BeMade>
+        <Equip>
+          <Damage>15</Damage>
+          <AttackSpeed>1</AttackSpeed>
+          <AttackRange>10</AttackRange>
+          <ModPath>Mod/Prop/Weapon/weapon_chang1</ModPath>
+          <WeaponKind>Spear</WeaponKind>
+          <Modifier>425ee6d1-bdaa-4a33-a4ca-ea6e51239e10</Modifier>
+        </Equip>
+      </Item>
+      <CostStuffCount>1</CostStuffCount>
+      <Light>
+        <Color>66ff00</Color>
+      </Light>
+      <ProduceMode>
+        <ProduceBuildings>
+          <li>
+            <Building>WeaponMaker</Building>
+            <Count>1</Count>
+          </li>
+        </ProduceBuildings>
+      </ProduceMode>
+    </ThingDef>
+  </List>
+</ThingDefs>

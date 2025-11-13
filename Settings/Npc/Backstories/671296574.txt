@@ -1,0 +1,3 @@
+﻿ID	Race	Grades	Sex	Name	Desc	BeginYear	Perception	Physique	Charisma	Intelligence	Luck	Fight	Qi	SocialContact	Medicine	Cooking	Building	Farming	Mining	Art	Manual	DouFa	DanQi	Fabao	FightSkill	Barrier	Zhen	F1	F2	F3	F4	F5	F6	IsCreat
+ID	种族	阶段 0童年 1成年 2重大事件 	性别 0均可 1男 2女	名字	描述	触发开始年份	感知	体质	魅力	悟性	运气	战斗	气感	社交 （所有技能等级后面可以附加,X。X为热爱程度 1为热爱 2为痴迷）	医术	厨艺	建筑	农事	采掘	艺术	制造	斗法	丹器	御物	术法	护体	阵法	特性1	特性2	特性3	特性4	特性5	特性6
+671296574	Human	1	0	西毒	他是江湖中公认的 “用毒宗师”：标志性武器 “蛇杖”暗藏剧毒眼镜蛇，杖头毒液见血封喉；擅长炼制奇毒，如能让人功力尽失的“奇鲮香木”与“醉仙蜜”，连洪七公也曾中招。行事毫无道德底线：为争夺《九阴真经》，设计杀害江南七怪（仅柯镇恶幸存）；利用欧阳克的野心，甚至在其重伤时见死不救（间接导致其死亡）；为逼郭靖交出真经，不惜以黄蓉性命相胁。“毒”不仅是他的武功标签，更是其心性的写照。	0	4	2	3	3	3	5,2	5,2	0,0	20,2	0,0	0,0	0,0	0,0	0,0	0,0	5,2	0,0	0,0	0,0	0,0	0,0	HighMan	Distrust	Cruel	DeepPotential	Rabbit_Hear	Rabbit_Fast	2

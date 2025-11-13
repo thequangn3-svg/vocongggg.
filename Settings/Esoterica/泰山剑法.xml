@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="49c3b155-62e3-4d70-b7b3-72480da0186a">
+      <DisplayName>Thái Sơn Kiếm Pháp</DisplayName>
+      <EffectDesc>Thái Sơn Kiếm Pháp nổi trội với sự dày dặn và trầm ổn, đường kiếm quy củ nghiêm cẩn, chiêu thức có khí thế hùng vĩ, công thủ vẹn toàn, thường dùng thế kiếm ổn định để làm đối thủ kiệt sức. Hiệu quả: Tăng uy lực pháp bảo, hiệu quả đẩy lùi và kháng cự đẩy lùi của pháp bảo. Học được kỹ năng chiến đấu -- Thái Sơn Thập Bát Bàn.</EffectDesc>
+      <Difficulty>10</Difficulty>
+      <StarLevel>2</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Dan2</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>f2f8f09b-a025-4e4d-9606-e5630e863ec1</Modifier>
+      <ProduceMode>
+        <WorldDrop>1</WorldDrop>
+        <DropRate>2</DropRate>
+      </ProduceMode>
+	   <Skills>
+			<li>Thái Sơn Thập Bát Bàn</li>
+		</Skills>
+    </Esoterica>
+  </List>
+</Esotericas>

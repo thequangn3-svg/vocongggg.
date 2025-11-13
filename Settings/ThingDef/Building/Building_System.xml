@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+  <List>
+    <ThingDef Type="Building" Name="FillSoil" Parent="FillBase">
+      <Color>EEEE00FF</Color>
+      <ThingName>Cải Tạo Đất Thường</ThingName>
+      <Desc>Chuyển đổi một khu vực thành đất.</Desc>
+      <Building>
+        <FillTarrain>Soil</FillTarrain>
+        <TerrainAffordanceNeeded>GroundShallowWater</TerrainAffordanceNeeded>
+        <BeMade>
+          <WorkToMake>68</WorkToMake>
+        </BeMade>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="FillFertileSoil" Parent="FillBase">
+      <Color>C1FFC1FF</Color>
+      <ThingName>Cải Tạo Đất Màu Mỡ</ThingName>
+      <Desc>Chuyển đổi một khu vực đất liền thành đất màu mỡ.</Desc>
+      <Building>
+        <FillTarrain>FertileSoil</FillTarrain>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <BeMade>
+          <WorkToMake>68</WorkToMake>
+        </BeMade>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="FillShallowWater" Parent="FillBase">
+      <Color>98F5FFFF</Color>
+      <ThingName>Cải Tạo Nước Nông</ThingName>
+      <Desc>Chuyển đổi một khu vực đất liền thành nước nông.</Desc>
+      <Building>
+        <FillTarrain>ShallowWater</FillTarrain>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <BeMade>
+          <WorkToMake>68</WorkToMake>
+        </BeMade>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="FillStoneLand" Parent="FillBase">
+      <Color>AC9254FF</Color>
+      <ThingName>Cải Tạo Đất Khoáng</ThingName>
+      <Desc>Chuyển đổi một khu vực thành đất khoáng.</Desc>
+      <Building>
+        <FillTarrain>StoneLand</FillTarrain>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <BeMade>
+          <WorkToMake>68</WorkToMake>
+        </BeMade>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="FillLingSoil" Parent="FillBase">
+      <Color>006550E5</Color>
+      <ThingName>Cải Tạo Linh Thổ</ThingName>
+      <Desc>Chuyển đổi một khu vực thành Linh Thổ (đất linh).</Desc>
+      <Building>
+        <FillTarrain>LingSoil</FillTarrain>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <BeMade>
+          <WorkToMake>68</WorkToMake>
+        </BeMade>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="FillLingWater" Parent="FillBase">
+      <Color>2EE2E8FF</Color>
+      <ThingName>Cải Tạo Linh Thủy</ThingName>
+      <Desc>Chuyển đổi một khu vực thành Linh Thủy (nước linh).</Desc>
+      <Building>
+        <FillTarrain>LingWater</FillTarrain>
+        <TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+        <BeMade>
+          <WorkToMake>68</WorkToMake>
+        </BeMade>
+      </Building>
+    </ThingDef>
+    <ThingDef Type="Building" Name="FillDepthWater" Parent="FillBase">
+      <Color>98F5FFFF</Color>
+      <ThingName>Cải Tạo Nước Sâu</ThingName>
+      <Desc>Chuyển đổi một khu vực nước nông thành [color=#98F5FF]nước sâu[/color].</Desc>
+      <Building>
+        <FillTarrain>DepthWater</FillTarrain>
+        <TerrainAffordanceNeeded>GroundShallowWater</TerrainAffordanceNeeded>
+        <BeMade>
+          <WorkToMake>68</WorkToMake>
+        </BeMade>
+      </Building>
+    </ThingDef>
+  </List>
+</ThingDefs>

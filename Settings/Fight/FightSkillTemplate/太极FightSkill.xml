@@ -1,0 +1,67 @@
+<FightSkills><List>
+
+	<Skill Name="野马分鬃">
+		<DisplayName>野马分鬃</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>12</CD>
+		<LingCost>1500</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>1500</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Aoe</Shape>
+		<SelectType>AllNpc</SelectType>
+		<HitEffect>33</HitEffect>
+		<BombEffect>52</BombEffect>
+	</Skill>
+	
+	<Skill Name="三环套月">
+		<DisplayName>三环套月</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>None</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>15</CD>
+		<LingCost>1050</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>2450</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Missile</Shape>
+		<SelectType>Target</SelectType>
+		<MissileEffect>26</MissileEffect>
+		<HitEffect>64</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>1</p2>
+			<p3>1</p3>
+			<p4>1</p4>
+		</Missile>
+	</Skill>
+	<Skill Name="手挥琵琶"><!--护体真强基础模板 --> 
+		<DisplayName>手挥琵琶</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Sheild</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>20</CD>
+		<LingCost>200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng10</CastAni>
+		<Value>1</Value>
+		<Value2>25</Value2>
+		<TargetCamp>Friendly</TargetCamp>
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>90011</HitEffect>
+	</Skill>
+	
+	
+</List></FightSkills>

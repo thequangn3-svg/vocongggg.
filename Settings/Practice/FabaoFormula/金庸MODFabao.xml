@@ -1,0 +1,30 @@
+<FabaoFormulas><List>
+	<Fabao Name="倚天剑">
+		<Normal>0</Normal>
+		<ItemName>倚天剑</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	<Fabao Name="玉峰针">
+		<Normal>0</Normal>
+		<ItemName>玉峰针</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+<Fabao Name="屠龙刀">
+		<Normal>0</Normal>
+		<ItemName>屠龙刀</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	<Fabao Name="血刀">
+		<Normal>0</Normal>
+		<ItemName>血刀</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+</List></FabaoFormulas>

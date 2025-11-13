@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+  <List>
+    <ThingDef Type="Item" Name="87a18311-d4db-4199-b7a3-8d34e90543e7" Parent="WanJie_AxeRingBase">
+      <ThingName>Thánh Hỏa Lệnh</ThingName>
+      <Rate>1</Rate>
+      <Desc>Thánh vật của Minh Giáo trong "Ỷ Thiên Đồ Long Ký", được làm từ kim loại đặc biệt, cực kỳ cứng rắn, bên trên khắc ghi những tinh hoa võ học của Minh Giáo Ba Tư, là biểu tượng quyền uy của Giáo chủ Minh Giáo.
+Hiệu quả trang bị: Tăng mạnh uy lực thuật pháp, Nguyên Linh Thuật Pháp +1, giới hạn cấp bậc Khí Cảm và Thuật Pháp +1.</Desc>
+      <TexPath>res/Sprs/object/object_gangyu01</TexPath>
+      <Color>ff6633</Color>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <Item Lable="Weapon" Kind="Equipment">
+        <BeMade>
+          <CostStuffCount>1</CostStuffCount>
+          <CostItems>
+            <Item name="Item_CopperBlock1" count="100" />
+            <Item name="Item_BossFeng_HuoYu" count="1" />
+          </CostItems>
+          <StuffCategories>
+            <Stuff name="MetalBlock" />
+          </StuffCategories>
+        </BeMade>
+        <Equip>
+          <Damage>15</Damage>
+          <AttackSpeed>1</AttackSpeed>
+          <AttackRange>3</AttackRange>
+          <ModPath>Mod/Prop/Weapon/weapon_huan5</ModPath>
+          <WeaponKind>Glove</WeaponKind>
+          <Modifier>2dbbef60-fd7e-497c-88f9-50f4f25a8105</Modifier>
+        </Equip>
+      </Item>
+      <CostStuffCount>1</CostStuffCount>
+      <Light>
+        <Color>ff6633</Color>
+      </Light>
+      <ProduceMode>
+        <ProduceBuildings>
+          <li>
+            <Building>WeaponMaker</Building>
+            <Count>1</Count>
+          </li>
+        </ProduceBuildings>
+      </ProduceMode>
+    </ThingDef>
+  </List>
+</ThingDefs>

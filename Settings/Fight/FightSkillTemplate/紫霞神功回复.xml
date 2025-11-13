@@ -1,0 +1,21 @@
+<FightSkills><List>
+	
+	<Skill Name="紫霞神功"><!--恢复技能基础模板 --> 
+		<DisplayName>紫霞神功</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>15</CD>
+		<LingCost>100</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>1500</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>90012</HitEffect>
+	</Skill>
+	
+</List></FightSkills>

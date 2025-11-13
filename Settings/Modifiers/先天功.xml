@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="2cf9be12-9b78-4e03-b46e-d8d631c1bbb1">
+      <DisplayName>先天功</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Properties>
+        <li Name="NpcLingMaxValue" AddP="0" AddV="0" BAddP="0" BAddV="500" Type="3" />
+        <li Name="FatigueRecoveryConstant" AddP="1" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NpcFight_SpellPowerAddP" AddP="0" AddV="0.25" BAddP="0" BAddV="0" Type="1" />
+        <li Name="NpcFight_FabaoPowerAddP" AddP="0" AddV="0.25" BAddP="0" BAddV="0" Type="1" />
+        <li Name="PotentialOfBasepracticeAddValue" AddP="0" AddV="2" BAddP="0" BAddV="0" Type="1" />
+        <li Name="RecoveryPower" AddP="5" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="NutritionToJingYuanK" AddP="1" AddV="0" BAddP="0" BAddV="0" Type="2" />
+        <li Name="PracticeFoodRecoveryConstant" AddP="1" AddV="0" BAddP="0" BAddV="0" Type="2" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

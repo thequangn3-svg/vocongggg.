@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Esotericas>
+  <List>
+    <Esoterica Name="0ca3d95f-3db6-45d7-b258-e1e630c97ba1">
+      <DisplayName>Đường Thi Kiếm Pháp</DisplayName>
+      <EffectDesc>Đổi tên các chiêu thức tương ứng với các bài Đường thi trong Đường Thi Kiếm Pháp thành các chữ đồng âm hoặc chữ khác hình cùng âm, ví dụ như "Ca Ông Hảm Thượng Lai" (Cô Hồng Hải Thượng Lai), "Thị Hoành Bất Cảm Quá" (Trì Hoàng Bất Cảm Cố), v.v. Khi Thích Trường Phát dạy Địch Vân và con gái Thích Phương Đường Thi Kiếm Pháp một cách nghiêm túc, ông nhấn mạnh rằng chiêu kiếm phải khiến kẻ địch nằm xuống thành một xác chết (nghĩa đen của 躺尸 kiếm pháp là Kiếm Pháp Thây Nằm), chiêu kiếm nặng nề, nhẹ nhàng hay nặng nề, tiến hay lùi đều vô cùng tàn độc.
+Hiệu quả: Tăng uy lực pháp bảo, khả năng đẩy lùi và tốc độ xoay chuyển của pháp bảo.</EffectDesc>
+      <Difficulty>3</Difficulty>
+      <StarLevel>0</StarLevel>
+      <OtherWorld>1</OtherWorld>
+      <DownMod>1</DownMod>
+      <GLevel>Qi</GLevel>
+      <Element>None</Element>
+      <Type>Fabao</Type>
+      <Modifier>ab9e936c-6454-4eb3-ba2b-b9d125d64a3c</Modifier>
+      <ProduceMode>
+        <InitialUnlock>1</InitialUnlock>
+        <WorldDrop>1</WorldDrop>
+        <DanFormula>
+        </DanFormula>
+      </ProduceMode>
+    </Esoterica>
+  </List>
+</Esotericas>

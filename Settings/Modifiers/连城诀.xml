@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="39dc937b-dcb6-4639-813e-55d511edd72f">
+      <DisplayName>连城诀</DisplayName>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,2,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Fight" Level="0" LevelOver="5" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcFight_FabaoPowerAddP" AddP="0" AddV="0" BAddP="0.2" BAddV="0" Type="4" />
+        <li Name="NpcFight_FabaoRepelDistanceAddV" AddP="0" AddV="0" BAddP="0.2" BAddV="0" Type="4" />
+        <li Name="NpcFight_FabaoTurnSpeedAddP" AddP="0" AddV="0" BAddP="0.2" BAddV="0" Type="4" />
+        <li Name="NpcFight_FabaoRepelResistanceAddV" AddP="0" AddV="0" BAddP="0.2" BAddV="0" Type="4" />
+        <li Name="NpcFight_FabaoTrailingLengthAddP" AddP="0" AddV="0" BAddP="0.2" BAddV="0" Type="4" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+</ModifierDefs>

@@ -1,0 +1,99 @@
+<Magics><List>
+	<Magic Name="易筋洗髓" Type="Class">
+		<DisplayName>易筋洗髓</DisplayName>
+		<Desc>消耗元气，将目标年龄重塑为14岁的状态，并恢复损失的所有身体部件。如对精怪使用，则会为其塑造一具崭新的身体。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>10</Param1><!-- 读条时间 -->
+		<CostAge>60</CostAge>
+		<CMD>Healing_Damage</CMD>
+		<SelectTarget>ZaoHuaThing</SelectTarget>
+		<ClassName>Magic_ZaoHuaSuTi</ClassName>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>300000</CostLing>
+	</Magic>
+	<Magic Name="吸星大法">
+		<DisplayName>吸星大法</DisplayName>
+		<Desc>对活物释放，消耗目标的寿命，补充自己的灵气。邪门秘术，会增加天谴值，减少门派声望。</Desc>
+		<Icon>res\Sprs\ui\icon_mingling01</Icon>
+		<Kind>Bad</Kind>
+		<Param1>0.1</Param1><!--天谴值/秒-->
+		<ScoreBase>-10</ScoreBase>
+		<ScoreBad>0</ScoreBad>
+		<CMD>AbsorbLing_Thing</CMD>
+		<SelectType>Npc</SelectType>
+	</Magic>
+	<Magic Name="生死符" Type="Class">
+		<DisplayName>生死符</DisplayName>
+		<Desc>击败对方后，打入生死符，能号令对方，使对方加入我方阵营。自身道行越高，双方境界与感知差距越大，越容易成功。如果目标有修为，则目标必须处于昏迷状态。对同一个目标只能使用一次。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>3</Param1> <!-- 读条时间 -->
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>生死符</ClassName>
+		<MaxArea>64</MaxArea>
+		<TargetDesc>请选择一个未被使用过生死符的敌人</TargetDesc>
+		<CostLing>300000</CostLing>
+	</Magic>
+	<Magic Name="North Sea Divine Art">
+		<DisplayName>North Sea Divine Art</DisplayName>
+		<Desc>When released on living beings, it replenishes one's own ling.</Desc>
+		<Icon>res\Sprs\ui\icon_mingling01</Icon>
+		<Kind>Good</Kind>
+		<Param1>0.1</Param1><!--天谴值/秒-->
+		<ScoreBase>0</ScoreBase>
+		<ScoreBad>0</ScoreBad>
+		<CMD>AbsorbLing_Thing</CMD>
+		<SelectType>Npc</SelectType>
+	</Magic>
+	<Magic Name="Healing_Damage">
+		<DisplayName>化伤术</DisplayName>
+		<Desc>运功替一个目标治疗其受到的内门伤害。疗效和施术者灵气多少有关。</Desc>
+		<Icon>res\Sprs\ui\icon_huashang01</Icon>
+		<Kind>Good</Kind>
+		<CostLing>10</CostLing>
+		<Penalty>0</Penalty>
+		<CMD>Healing_Damage</CMD>
+		<CastFavour>ThankTreat</CastFavour>
+		<SelectType>NpcWithSelf</SelectType>
+	</Magic>
+	
+	<Magic Name="LingStoneMake">
+		<DisplayName>炼制灵石</DisplayName>
+		<Desc>将灵气凝结为灵石，每5000灵气一个。该行为会一直执行，直到停止或者灵气不足。</Desc>
+		<Icon>res\Sprs\ui\icon_lingjshi01</Icon>
+		<Param1>20</Param1><!--施法时间-->
+		<CostLing>5000</CostLing>
+		<CostAge>0</CostAge>
+		<CMD>AbsorbGong_11</CMD>
+	</Magic>
+	<Magic Name="先天功">
+		<DisplayName>先天功</DisplayName>
+		<Desc>道家的一种性命双修的功法，强调先天三宝元气、元神、元精的修炼，通过聚三宝合于一身，达到炼虚合道的境界。进入空无之境，思虑静止，因此修为迅速提升。</Desc>
+		<Icon>res\Sprs\ui\icon_ruding01</Icon>
+		<Param1>10</Param1><!--修炼速度加成-->
+		<Param2>0.005</Param2><!--寿命消耗/秒-->
+		<Param3>10</Param3><!--精元消耗倍率-->
+		<CostLing>0</CostLing>
+		<CostAge>0</CostAge>
+		<Penalty>0</Penalty>
+		<ScoreBase>0</ScoreBase>
+		<ScoreGood>0</ScoreGood>
+		<ScoreBad>0</ScoreBad>
+		<CMD>ClosedDoor</CMD>
+		<SelectType>CloseDoor</SelectType>
+	</Magic>
+	<Magic Name="先天吐纳">
+		<DisplayName>先天吐纳</DisplayName>
+		<Desc>前往指定地点吸收环境中的灵气</Desc>
+		<Icon>res\Sprs\ui\icon_lingxi01</Icon>
+		<CostLing>0</CostLing>
+		<CostAge>0</CostAge>
+		<Param1>200</Param1><!--提高吸灵速度N倍-->
+		<CMD>AbsorbLing</CMD>
+		<SelectType>AbsorbLing</SelectType>
+	</Magic>
+	
+</List></Magics>

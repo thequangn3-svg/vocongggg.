@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="b1cdb15c-258e-4160-bad9-5d65034304cd">
+      <DisplayName>吸星大發</DisplayName>
+      <Desc>增加气感上限，基础灵气上限。术法元灵+1.</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Skills>
+        <li Name="Qi" Level="0" LevelOver="5" Type="2" />
+      </Skills>
+      <Properties>
+        <li Name="NpcLingMaxValue" AddP="0" AddV="0" BAddP="0" BAddV="500" Type="3" />
+		 <li Name="NpcFight_FightSkillSoul" AddP="0" AddV="1" BAddP="0" BAddV="0" Type="1" />
+		 <li Name="LingAbsorbSpeed" AddP="20"/>
+		 <SpecialAbility>
+		<Ability Kind="HitAddRecovery" fParam1="0.2"  Desc="造成伤害的20%会补充为法宝自身的灵气。"/>
+		</SpecialAbility>
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+  <Modifier Name="吸星大法" Type="Normal">
+		<DisplayName>吸星大法</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="10000"/>
+			<li Name="LingAbsorbSpeed" BAddV="10"/>
+		</Properties>
+	</Modifier> 
+</ModifierDefs>
